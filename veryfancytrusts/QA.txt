@@ -1,0 +1,28 @@
+RUN dev/test_engine.lua
+574 checks passed
+Zeid II / Ayame: Ground Strike -> Tachi: Kasha = Light
+Zeid II / Ayame: Ground Strike -> Tachi: Gekko = Distortion
+RUN dev/test_integration.lua
+133 integration assertions passed (mock runtime and GUI)
+153 total integration assertions passed including actual entrypoint smoke test
+160 integration assertions including rebrand and command tests
+173 integration assertions including v0.4.6 preset action placement
+182 integration assertions including compact mode
+189 integration assertions including mode switching, preset and action dispatch
+194 integration assertions including compact state rendering
+RUN dev/test_v042.lua
+160 v0.4.2 assertions passed; 120/120 unique source/observed name-model identities; 19 previously live-validated
+RUN dev/test_v044.lua
+46 v0.4.4 assertions passed (bundled evidence and theme/font stack)
+RUN dev/test_v045.lua
+254 v0.4.5 layout and semantic palette assertions passed
+RUN dev/test_v046.lua
+72 v0.4.6 input, responsive summary and interaction assertions passed
+RUN dev/test_v0471.lua
+8 compact roster assertions passed
+RUN dev/test_v0475.lua
+18 compact button state assertions passed
+RUN dev/test_migration.lua
+25 migration assertions passed (actual VanaCore codec/store; mocked filesystem and character)
+RUN dev/test_persistence.lua
+44 persistence assertions passed (official VanaCore settings.lua, supplied JSON, mocked filesystem and game)

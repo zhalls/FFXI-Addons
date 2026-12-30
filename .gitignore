@@ -1,0 +1,35 @@
+# ==================================================
+# FFXI-Addons - Repository Ignore Rules
+# ==================================================
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.old
+*~
+
+# Diagnostic and runtime logs
+*.log
+*.dmp
+
+# Packaged releases
+*.zip
+*.7z
+*.rar
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example

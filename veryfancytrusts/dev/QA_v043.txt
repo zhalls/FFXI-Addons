@@ -1,0 +1,13 @@
+574 checks passed
+Zeid II / Ayame: Ground Strike -> Tachi: Kasha = Light
+Zeid II / Ayame: Ground Strike -> Tachi: Gekko = Distortion
+115 integration assertions passed (mock runtime and GUI)
+131 total integration assertions passed including actual entrypoint smoke test
+137 integration assertions including rebrand and command tests
+44 persistence assertions passed (official VanaCore settings.lua, supplied JSON, mocked filesystem and game)
+160 v0.4.2 assertions passed; 120/120 unique source/observed name-model identities; 19 previously live-validated
+25 migration assertions passed (actual VanaCore codec/store; mocked filesystem and character)
+
+Total: 940 distinct offline assertions (574 + 137 + 44 + 160 + 25). Intermediate integration subtotals are not counted twice.
+Native rendering, migration on real Windows filesystem, live behavior and the full historical management suite remain unverified.
+Metadata regeneration against the original supplied CEXI and VanaCore ZIPs: all five generated Lua tables and all three coverage/assignment reports byte-identical to v0.4.2. No changes to gameplay algorithms or generated metadata.

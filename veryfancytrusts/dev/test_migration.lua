@@ -1,0 +1,19 @@
+local checks=0
+local function check(x,m) assert(x,m); checks=checks+1 end
+local path=assert(os.getenv('VANACORE_SETTINGS'))
+local migration=require('settings_migration')
+local old='mock\\settings\\addons\\fancytrusts_native'
+local new='mock\\settings\\addons\\veryfancytrusts'
+local fixture=assert(io.open('dev/fixtures/observations.json','rb'));local observations=fixture:read('*a');fixture:close()
+local files,dirs={},{}
+local function reset() files={};dirs={[old]=true,[old..'\\Tester']=true,[old..'\\Other']=true};files[old..'\\settings.json']='{"max_trusts":4,"presets":[{"name":"Test","ids":[900,910]}],"opacity":0.8}';files[old..'\\Tester\\weapon_observations.json']=observations;files[old..'\\Other\\weapon_observations.json']='{"enabled":false,"observations":{"972":["Penta Thrust"]}}' end
+local fs={exists=function(p)return files[p]~=nil or dirs[p]~=nil end,create_dir=function(p)dirs[p]=true;return true end,list=function(p,filter,which)check(p==old and filter=='' and which=='folders','folder list contract');return {'Tester','Other','..','a/b'}end,write=function(p,text)files[p]=text;return true end}
+local char='Tester'; local hooks={after=function()end,protect=function(_,fn,...)return fn(...)end}
+vana={paths={install='mock'},fs=fs,game={character=function()return char,11 end},time={clock=function()return 100 end},log=function(m)error(m)end}
+assert(loadfile(path))(hooks,'veryfancytrusts')
+local function read(p)return files[p]end
+reset();local ok,n=migration.run(vana,read);check(ok and n==3,'copy global and two chars');check(files[new..'\\settings.json']==files[old..'\\settings.json'],'global exact copy');check(files[new..'\\Tester\\weapon_observations.json']==observations,'fixture exact copy');check(files[new..'\\Other\\weapon_observations.json']==files[old..'\\Other\\weapon_observations.json'],'other char copy');check(not dirs[new..'\\..'],'no traversal');ok,n=migration.run(vana,read);check(ok and n==0,'idempotent');files[new..'\\settings.json']='{"max_trusts":5}';ok,n=migration.run(vana,read);check(ok and n==0,'no overwrite');check(files[new..'\\settings.json']=='{"max_trusts":5}','new destination wins');check(files[old..'\\Tester\\weapon_observations.json']==observations,'source intact')
+reset();files[old..'\\settings.json']='invalid';ok,n=migration.run(vana,read);check(not ok and n:find('invalid legacy JSON',1,true),'bad json rejected');check(not files[new..'\\settings.json'],'bad json not copied');reset();local original_write=fs.write;fs.write=function()return nil,'locked'end;ok,n=migration.run(vana,read);check(not ok and n:find('locked',1,true),'write failure surfaced');check(not files[new..'\\settings.json'],'failed write no defaults');fs.write=original_write
+reset();ok,n=migration.run(vana,read);check(ok,'valid migration');local open=io.open;io.open=function(p,mode)if files[p] then return {read=function()return files[p]end,close=function()end} end end
+local config=vana.settings.register({defaults={max_trusts=3,presets={},opacity=.9}});local store=vana.settings.register({name='weapon_observations',scope='character',defaults={enabled=true,observations={}}});check(config.data.max_trusts==4 and config.data.presets[1].ids[2]==910 and config.data.opacity==.8,'actual settings global recovery');local observer=require('trust_observer');check(#observer.inventory(store,910)==6,'actual settings observation recovery');check(store.data.observations[900][1]=='Tachi: Kasha','numeric key recovery');char='Other';check(vana.settings.character()=='Other' and store.data.enabled==false,'other character preferences');check(store.data.observations[972][1]=='Penta Thrust','other character isolation');char='Tester';check(vana.settings.character()=='Tester' and #observer.inventory(store,910)==6,'switch restores');io.open=open
+files={};dirs={};ok,n=migration.run(vana,read);check(ok and n==0,'fresh install');print(checks..' migration assertions passed (actual VanaCore codec/store; mocked filesystem and character)')

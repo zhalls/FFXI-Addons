@@ -1,0 +1,163 @@
+trust_id,trust,skill_list_id,skill_key,skill_name,server_properties,client_properties,source_defined,observed_execution,id_inferred_from_name,property_conflict,enemy_target
+897,Naji,1012,ws:33,Burning Blade,Liquefaction,Liquefaction,True,False,False,False,True
+897,Naji,1012,ws:34,Red Lotus Blade,Liquefaction; Detonation,Liquefaction; Detonation,True,False,False,False,True
+897,Naji,1012,ws:40,Vorpal Blade,Scission; Impaction,Scission; Impaction,True,False,False,False,True
+898,Kupipi,1013,ws:163,Starlight,,,True,False,False,False,False
+898,Kupipi,1013,ws:164,Moonlight,,,True,False,False,False,False
+899,Excenmille,1014,ws:112,Double Thrust,Transfixion,Transfixion,True,False,False,False,True
+899,Excenmille,1014,ws:115,Leg Sweep,Impaction,Impaction,True,False,False,False,True
+899,Excenmille,1014,ws:116,Penta Thrust,Compression,Compression,True,False,False,False,True
+900,Ayame,1015,ws:144,Tachi: Enpi,Transfixion; Scission,Transfixion; Scission,True,False,False,False,True
+900,Ayame,1015,ws:145,Tachi: Hobaku,Induration,Induration,True,False,False,False,True
+900,Ayame,1015,ws:146,Tachi: Goten,Transfixion; Impaction,Transfixion; Impaction,True,False,False,False,True
+900,Ayame,1015,ws:147,Tachi: Kagero,Liquefaction,Liquefaction,True,False,False,False,True
+900,Ayame,1015,ws:148,Tachi: Jinpu,Scission; Detonation,Scission; Detonation,True,False,False,False,True
+900,Ayame,1015,ws:150,Tachi: Yukikaze,Induration; Detonation,Induration; Detonation,True,False,False,False,True
+900,Ayame,1015,ws:151,Tachi: Gekko,Distortion; Reverberation,Distortion; Reverberation,True,False,False,False,True
+900,Ayame,1015,ws:152,Tachi: Kasha,Fusion; Compression,Fusion; Compression,True,False,False,False,True
+901,Nanaa Mihgo,1016,ws:16,Wasp Sting,Scission,Scission,True,False,False,False,True
+901,Nanaa Mihgo,1016,ws:23,Dancing Edge,Scission; Detonation,Scission; Detonation,True,False,False,False,True
+901,Nanaa Mihgo,1016,npc:3189,King Cobra Clamp,Fragmentation; Distortion,Fragmentation; Distortion,True,False,False,False,True
+902,Curilla,1017,ws:34,Red Lotus Blade,Liquefaction; Detonation,Liquefaction; Detonation,True,False,False,False,True
+902,Curilla,1017,ws:37,Seraph Blade,Scission,Scission,True,False,False,False,True
+902,Curilla,1017,ws:41,Swift Blade,Gravitation,Gravitation,True,False,False,False,True
+903,Volker,1018,ws:34,Red Lotus Blade,Liquefaction; Detonation,Liquefaction; Detonation,True,False,False,False,True
+903,Volker,1018,ws:39,Spirits Within,,,True,False,False,False,True
+903,Volker,1018,ws:40,Vorpal Blade,Scission; Impaction,Scission; Impaction,True,False,False,False,True
+903,Volker,1018,ws:42,Savage Blade,Fragmentation; Scission,Fragmentation; Scission,True,False,False,False,True
+905,Trion,1020,ws:34,Red Lotus Blade,Liquefaction; Detonation,Liquefaction; Detonation,True,False,False,False,True
+905,Trion,1020,ws:35,Flat Blade,Impaction,Impaction,True,False,False,False,True
+905,Trion,1020,ws:42,Savage Blade,Fragmentation; Scission,Fragmentation; Scission,True,False,False,False,True
+905,Trion,1020,npc:3193,Royal Bash,,,True,False,False,False,True
+905,Trion,1020,npc:3194,Royal Savior,,,True,False,False,False,False
+907,Lion,1022,npc:3198,Grapeshot,Liquefaction; Compression,Reverberation; Transfixion,True,False,False,True,True
+907,Lion,1022,npc:3199,Pirate Pummel,Gravitation,Fusion; Impaction,True,False,False,True,True
+907,Lion,1022,npc:3200,Powder Keg,Reverberation; Transfixion,Fusion; Compression,True,False,False,True,True
+907,Lion,1022,npc:3201,Walk the Plank,Fusion,Light; Distortion,True,False,False,True,True
+908,Tenzen,1023,npc:1390,Amatsu: Torimai,Transfixion; Scission,Transfixion; Scission,True,False,False,False,True
+908,Tenzen,1023,npc:1391,Amatsu: Kazakiri,Scission; Detonation,Scission; Detonation,True,False,False,False,True
+908,Tenzen,1023,npc:1392,Amatsu: Yukiarashi,Induration; Detonation,Induration; Detonation,True,False,False,False,True
+908,Tenzen,1023,npc:1393,Amatsu: Tsukioboro,Distortion; Reverberation,Distortion; Reverberation,True,False,False,False,True
+908,Tenzen,1023,npc:1394,Amatsu: Hanaikusa,Fusion; Compression,Fusion; Compression,True,False,False,False,True
+908,Tenzen,1023,npc:1395,Amatsu: Tsukikage,Fragmentation; Detonation,Darkness; Fragmentation,True,False,False,True,True
+909,Mihli Aliapoh,1024,ws:162,Brainshaker,Reverberation,Reverberation,True,False,False,False,True
+909,Mihli Aliapoh,1024,ws:166,True Strike,Detonation; Impaction,Detonation; Impaction,True,False,False,False,True
+909,Mihli Aliapoh,1024,ws:168,Hexa Strike,Fusion,Fusion,True,False,False,False,True
+909,Mihli Aliapoh,1024,npc:3203,Scouring Bubbles,Darkness; Distortion,Darkness; Distortion,True,False,False,False,True
+910,Valaineral,1025,ws:34,Red Lotus Blade,Liquefaction; Detonation,Liquefaction; Detonation,True,False,False,False,True
+910,Valaineral,1025,ws:41,Swift Blade,Gravitation,Gravitation,True,False,False,False,True
+910,Valaineral,1025,ws:42,Savage Blade,Fragmentation; Scission,Fragmentation; Scission,True,False,False,False,True
+910,Valaineral,1025,ws:238,Uriel Blade,Light; Fragmentation,Light; Fragmentation,True,False,False,False,True
+910,Valaineral,1025,ws:38,Circle Blade,Reverberation; Impaction,Reverberation; Impaction,False,True,True,False,True
+912,Naja Salaheem,1027,ws:166,True Strike,Detonation; Impaction,Detonation; Impaction,True,False,False,False,True
+912,Naja Salaheem,1027,ws:168,Hexa Strike,Fusion,Fusion,True,False,False,False,True
+912,Naja Salaheem,1027,ws:169,Black Halo,Fragmentation; Compression,Fragmentation; Compression,True,False,False,False,True
+912,Naja Salaheem,1027,npc:3215,Peacebreaker,,Distortion; Reverberation,True,False,False,True,True
+913,Prishe,1028,npc:3234,Nullifying Dropkick,Induration; Detonation; Impaction,Induration; Detonation; Impaction,True,False,False,False,True
+913,Prishe,1028,npc:3235,Auroral Uppercut,Light; Fragmentation,Light; Fragmentation,True,False,False,False,True
+913,Prishe,1028,npc:3236,Knuckle Sandwich,Fusion; Compression; Impaction,Fusion; Compression,True,False,False,True,True
+915,Shikaree Z,1030,ws:114,Raiden Thrust,Transfixion; Impaction,Transfixion; Impaction,True,False,False,False,True
+915,Shikaree Z,1030,ws:118,Skewer,Transfixion; Impaction,Transfixion; Impaction,True,False,False,False,True
+915,Shikaree Z,1030,ws:119,Wheeling Thrust,Fusion,Fusion,True,False,False,False,True
+915,Shikaree Z,1030,ws:120,Impulse Drive,Gravitation; Induration,Gravitation; Induration,True,False,False,False,True
+917,Iron Eater,1032,ws:80,Shield Break,Impaction,Impaction,True,False,False,False,True
+917,Iron Eater,1032,ws:83,Armor Break,Impaction,Impaction,True,False,False,False,True
+917,Iron Eater,1032,ws:88,Steel Cyclone,Distortion; Detonation,Distortion; Detonation,True,False,False,False,True
+918,Gessho,1033,npc:3256,Hane Fubuki,Transfixion,Transfixion,True,False,False,False,True
+918,Gessho,1033,npc:3257,Shibaraku,Darkness; Gravitation,Darkness; Gravitation,True,False,False,False,True
+918,Gessho,1033,npc:3258,Shiko no Mitate,,,True,False,False,False,False
+918,Gessho,1033,npc:3259,Happobarai,Reverberation; Impaction,Reverberation; Impaction,True,False,False,False,True
+918,Gessho,1033,npc:3260,Rinpyotosha,,,True,False,False,False,False
+920,Rainemard,1035,ws:33,Burning Blade,Liquefaction,Liquefaction,True,False,False,False,True
+920,Rainemard,1035,ws:34,Red Lotus Blade,Liquefaction; Detonation,Liquefaction; Detonation,True,False,False,False,True
+920,Rainemard,1035,ws:40,Vorpal Blade,Scission; Impaction,Scission; Impaction,True,False,False,False,True
+920,Rainemard,1035,ws:42,Savage Blade,Fragmentation; Scission,Fragmentation; Scission,True,False,False,False,True
+922,Lehko Habhoka,1037,npc:3230,Inspirit,,,True,False,False,False,False
+922,Lehko Habhoka,1037,npc:3231,Debonair Rush,,Scission; Detonation,True,False,False,True,True
+922,Lehko Habhoka,1037,npc:3232,Iridal Pierce,,Light; Fragmentation,True,False,False,True,True
+922,Lehko Habhoka,1037,npc:3233,Lunar Revolution,,Gravitation; Reverberation,True,False,False,True,True
+923,Nashmeira,1038,npc:3243,Imperial Authority,Fragmentation; Distortion,Fragmentation; Distortion,True,False,False,False,True
+932,Fablinix,1047,npc:3261,Bomb Toss,Liquefaction; Detonation,Liquefaction,True,False,False,True,True
+932,Fablinix,1047,npc:3262,Goblin Rush,Fusion; Impaction,Fusion; Impaction,True,False,False,False,True
+933,Maat,1048,npc:3263,Bear Killer,,Reverberation; Impaction,True,False,False,True,True
+933,Maat,1048,npc:3413,Combo,Impaction,Impaction,True,False,False,False,True
+933,Maat,1048,npc:3414,One-Ilm Punch,Compression,Compression,True,False,False,False,True
+933,Maat,1048,npc:3415,Howling Fist,Transfixion; Impaction,Transfixion; Impaction,True,False,False,False,True
+933,Maat,1048,npc:3416,Dragon Kick,Fragmentation,Fragmentation,True,False,False,False,True
+933,Maat,1048,npc:3417,Asuran Fists,Gravitation; Liquefaction,Gravitation; Liquefaction,True,False,False,False,True
+936,Karaha-Baruha,1051,npc:3336,Howling Moon,,Darkness; Distortion,True,False,False,True,True
+936,Karaha-Baruha,1051,ws:183,Spirit Taker,,,True,False,False,False,True
+936,Karaha-Baruha,1051,ws:179,Starburst,Compression; Reverberation,Compression; Reverberation,True,False,False,False,True
+936,Karaha-Baruha,1051,ws:180,Sunburst,Compression; Reverberation,Compression; Reverberation,True,False,False,False,True
+939,Areuhat,1054,ws:37,Seraph Blade,Scission,Scission,True,False,False,False,True
+939,Areuhat,1054,ws:40,Vorpal Blade,Scission; Impaction,Scission; Impaction,True,False,False,False,True
+939,Areuhat,1054,ws:42,Savage Blade,Fragmentation; Scission,Fragmentation; Scission,True,False,False,False,True
+939,Areuhat,1054,npc:3438,Dragon Breath,Light; Fusion,Light; Fusion,True,False,False,False,True
+939,Areuhat,1054,npc:3439,Hurricane Wing,Scission; Detonation,Scission; Detonation,True,False,False,False,True
+940,Semih Lafihna,1055,npc:3487,Sidewinder,Reverberation; Transfixion; Detonation,Reverberation; Transfixion; Detonation,True,False,False,False,True
+940,Semih Lafihna,1055,npc:3488,Arching Arrow,Fusion,Fusion,True,True,True,False,True
+940,Semih Lafihna,1055,npc:3489,Stellar Arrow,Darkness; Gravitation,Darkness; Gravitation,True,False,False,False,True
+940,Semih Lafihna,1055,npc:3490,Lux Arrow,Fragmentation; Distortion,Fragmentation; Distortion,True,False,False,False,True
+944,Ferreous Coffin,1059,ws:170,Randgrith,Light; Fragmentation,Light; Fragmentation,True,False,False,False,True
+946,Mumor,1061,ws:165,Skullbreaker,Induration; Reverberation,Induration; Reverberation,True,False,False,False,True
+947,Uka Totlihn,1062,ws:167,Judgment,Impaction,Impaction,True,False,False,False,True
+951,Rahal,1066,ws:32,Fast Blade,Scission,Scission,True,False,False,False,True
+951,Rahal,1066,ws:37,Seraph Blade,Scission,Scission,True,False,False,False,True
+951,Rahal,1066,ws:42,Savage Blade,Fragmentation; Scission,Fragmentation; Scission,True,False,False,False,True
+951,Rahal,1066,ws:41,Swift Blade,Gravitation,Gravitation,True,False,False,False,True
+960,Rughadjeen,1075,ws:49,Power Slash,Transfixion,Transfixion,True,False,False,False,True
+960,Rughadjeen,1075,ws:54,Sickle Moon,Scission; Impaction,Scission; Impaction,True,False,False,False,True
+960,Rughadjeen,1075,ws:56,Ground Strike,Fragmentation; Distortion,Fragmentation; Distortion,True,False,False,False,True
+960,Rughadjeen,1075,npc:3237,Victory Beacon,Light; Distortion,Light; Distortion,True,False,False,False,True
+967,Qultada,1082,ws:33,Burning Blade,Liquefaction,Liquefaction,True,False,False,False,True
+967,Qultada,1082,ws:42,Savage Blade,Fragmentation; Scission,Fragmentation; Scission,True,False,False,False,True
+967,Qultada,1082,ws:210,Sniper Shot,Liquefaction; Transfixion,Liquefaction; Transfixion,True,False,False,False,True
+967,Qultada,1082,ws:215,Detonator,Fusion; Transfixion,Fusion; Transfixion,True,False,False,False,True
+968,Adelheid,1083,npc:3466,Paralyzing Microtube,Induration; Reverberation,Induration,True,False,False,True,True
+968,Adelheid,1083,npc:3467,Silencing Microtube,Liquefaction; Detonation,Liquefaction; Detonation,True,False,False,False,True
+968,Adelheid,1083,npc:3468,Binding Microtube,Gravitation; Induration,Gravitation; Induration,True,False,False,False,True
+968,Adelheid,1083,npc:3469,Twirling Dervish,Light; Fusion,Light; Fusion,True,False,False,False,True
+971,Mildaurion,1086,npc:3470,Great Wheel,Fragmentation; Scission,Fragmentation; Scission,True,False,False,False,True
+971,Mildaurion,1086,npc:3471,Light Blade,Light; Fusion,Light; Fusion,True,False,False,False,True
+971,Mildaurion,1086,npc:3472,Vortex,Distortion; Reverberation,Distortion; Reverberation,True,False,False,False,True
+971,Mildaurion,1086,npc:3473,Stellar Burst,Darkness; Gravitation,Darkness; Gravitation,True,False,False,False,True
+972,Halver,1087,ws:114,Raiden Thrust,Transfixion; Impaction,Transfixion; Impaction,False,True,True,False,True
+972,Halver,1087,ws:120,Impulse Drive,Gravitation; Induration,Gravitation; Induration,False,True,True,False,True
+972,Halver,1087,ws:116,Penta Thrust,Compression,Compression,False,True,True,False,True
+982,Abquhbah,1097,ws:1,Combo,Impaction,Impaction,True,False,False,False,True
+982,Abquhbah,1097,ws:4,Backhand Blow,Detonation,Detonation,True,False,False,False,True
+982,Abquhbah,1097,npc:3541,Salaheem Spirit,,,True,False,False,False,False
+984,August,1099,npc:368,Blockhead,,,True,False,False,False,True
+992,Aahm,1107,npc:3706,Cross Reaver,,,True,False,False,False,True
+992,Aahm,1107,npc:3708,Swift Blade,Gravitation,Gravitation,True,False,False,False,True
+992,Aahm,1107,npc:3709,Chant du Cygne,Light; Distortion,Light; Distortion,True,False,False,False,True
+993,Aaev,1108,npc:3710,Arrogance Incarnate,,,True,False,False,False,True
+993,Aaev,1108,npc:3711,Vorpal Blade,Scission; Impaction,Scission; Impaction,True,False,False,False,True
+993,Aaev,1108,npc:3712,Dominion Slash,,,True,False,False,False,True
+993,Aaev,1108,npc:3713,Chant du Cygne,Light; Distortion,Light; Distortion,True,False,False,False,True
+994,Aamr,1109,npc:3715,Rampage,Scission,Scission,True,False,False,False,True
+994,Aamr,1109,npc:3716,Calamity,Scission; Impaction,Scission; Impaction,True,False,False,False,True
+994,Aamr,1109,npc:3717,Havoc Spiral,,,True,False,False,False,True
+994,Aamr,1109,npc:3718,Cloudsplitter,Darkness; Fragmentation,Darkness; Fragmentation,True,False,False,False,True
+995,Aatt,1110,npc:3720,Amon Drive,,,True,False,False,False,True
+995,Aatt,1110,npc:3721,Guillotine,Induration,Induration,True,False,False,False,True
+996,Aagk,1111,npc:3722,Tachi: Yukikaze,Induration; Detonation,Induration; Detonation,True,False,False,False,True
+996,Aagk,1111,npc:3723,Tachi: Gekko,Distortion; Reverberation,Distortion; Reverberation,True,False,False,False,True
+996,Aagk,1111,npc:3724,Dragonfall,,,True,False,False,False,True
+996,Aagk,1111,npc:3725,Tachi: Kasha,Fusion; Compression,Fusion; Compression,True,False,False,False,True
+996,Aagk,1111,npc:3726,Tachi: Fudo,Light; Distortion,Light; Distortion,True,False,False,False,True
+1006,Maat (UC),1121,npc:3496,Hollow Smite,Light; Fragmentation,Light; Fragmentation,True,False,False,False,True
+1009,Lion II,1124,npc:3491,Grapeshot,Liquefaction; Compression,Reverberation; Transfixion,True,False,False,True,True
+1009,Lion II,1124,npc:3492,Pirate Pummel,Gravitation,Fusion; Impaction,True,False,False,True,True
+1009,Lion II,1124,npc:3493,Powder Keg,Reverberation; Transfixion,Fusion; Compression,True,False,False,True,True
+1009,Lion II,1124,npc:3494,Walk the Plank,Fusion,Light; Distortion,True,False,False,True,True
+1010,Zeid II,1125,ws:56,Ground Strike,Fragmentation; Distortion,Fragmentation; Distortion,True,True,True,False,True
+1011,Prishe II,1126,npc:3234,Nullifying Dropkick,Induration; Detonation; Impaction,Induration; Detonation; Impaction,True,False,False,False,True
+1011,Prishe II,1126,npc:3235,Auroral Uppercut,Light; Fragmentation,Light; Fragmentation,True,False,False,False,True
+1011,Prishe II,1126,npc:3236,Knuckle Sandwich,Fusion; Compression; Impaction,Fusion; Compression,True,False,False,True,True
+1012,Nashmeira II,1127,npc:3243,Imperial Authority,Fragmentation; Distortion,Fragmentation; Distortion,True,False,False,False,True
+1014,Tenzen II,1129,npc:3542,Oisoya,Light; Distortion,Light; Distortion,True,False,False,False,True
+1019,Shantotto II,1134,npc:3740,Final Exam,Light; Fusion,Light; Fusion,True,False,False,False,True
+1019,Shantotto II,1134,npc:3741,Doctor's Orders,Darkness; Gravitation,Darkness; Gravitation,True,False,False,False,True
+1019,Shantotto II,1134,npc:3742,Empirical Research,Fragmentation; Transfixion,Fragmentation; Transfixion,True,False,False,False,True
+1019,Shantotto II,1134,npc:3743,Lesson in Pain,Distortion; Scission,Distortion; Scission,True,False,False,False,True

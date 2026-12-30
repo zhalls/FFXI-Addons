@@ -1,0 +1,87 @@
+name: Addon draft releases
+
+on:
+  push:
+    tags:
+      - 'smnbar-v*'
+      - 'veryfancytrusts-v*'
+
+permissions:
+  contents: write
+
+jobs:
+  draft-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out tagged source
+        uses: actions/checkout@v4
+
+      - name: Package addon
+        id: package
+        env:
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+
+          case "$RELEASE_TAG" in
+            smnbar-v*)
+              addon="smnbar"
+              version="${RELEASE_TAG#smnbar-v}"
+              title="SMNBar v${version}"
+              archive="SMNBar_v${version}.zip"
+              ;;
+            veryfancytrusts-v*)
+              addon="veryfancytrusts"
+              version="${RELEASE_TAG#veryfancytrusts-v}"
+              title="VeryFancyTrusts v${version}"
+              archive="VeryFancyTrusts_${version}.zip"
+              ;;
+            *)
+              echo "Unsupported release tag: $RELEASE_TAG" >&2
+              exit 1
+              ;;
+          esac
+
+          if [[ ! "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "Release tags must use four numeric version components: $RELEASE_TAG" >&2
+            exit 1
+          fi
+
+          entrypoint="${addon}/${addon}.lua"
+          if [[ ! -f "$entrypoint" || ! -f "${addon}/README.md" ]]; then
+            echo "Addon entrypoint or README is missing from $RELEASE_TAG" >&2
+            exit 1
+          fi
+
+          git archive --format=zip "$GITHUB_SHA" "$addon" > "$archive"
+          unzip -Z1 "$archive" | grep -Fxq "$entrypoint"
+          unzip -Z1 "$archive" | grep -Fxq "${addon}/README.md"
+
+          echo "addon=$addon" >> "$GITHUB_OUTPUT"
+          echo "tag=$RELEASE_TAG" >> "$GITHUB_OUTPUT"
+          echo "title=$title" >> "$GITHUB_OUTPUT"
+          echo "archive=$archive" >> "$GITHUB_OUTPUT"
+
+      - name: Create draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ADDON: ${{ steps.package.outputs.addon }}
+          TAG: ${{ steps.package.outputs.tag }}
+          TITLE: ${{ steps.package.outputs.title }}
+          ARCHIVE: ${{ steps.package.outputs.archive }}
+        run: |
+          set -euo pipefail
+
+          notes_file="${RUNNER_TEMP}/release-notes.md"
+          {
+            printf '## Installation\n\n'
+            printf 'Download `%s` and extract the included `%s` folder into your active addon directory. Follow the addon README for complete installation and upgrade instructions.\n\n' "$ARCHIVE" "$ADDON"
+            printf '## Documentation\n\n'
+            printf -- '- [README](https://github.com/%s/blob/%s/%s/README.md)\n' "$GITHUB_REPOSITORY" "$TAG" "$ADDON"
+            printf -- '- [Changelog](https://github.com/%s/blob/%s/%s/CHANGELOG.md)\n' "$GITHUB_REPOSITORY" "$TAG" "$ADDON"
+          } > "$notes_file"
+
+          gh release create "$TAG" "$ARCHIVE" \
+            --draft \
+            --title "$TITLE" \
+            --notes-file "$notes_file"

@@ -1,0 +1,150 @@
+PASS bidirectional handshake
+PASS MSA local summon dispatch
+PASS MSA remote summon uses local controller
+PASS dispatch acknowledgment
+PASS duplicate action suppressed
+PASS stale action suppressed
+PASS wrong recipient session suppressed
+PASS MSA swap begins locally
+PASS unlearned remote summon does not release current pet
+PASS recipient validation decline acknowledged
+PASS confirmed local release then summon; remote unchanged
+PASS MSA paired BP local dispatch
+PASS MSA complementary BP preserved
+PASS no receiver rebroadcast
+PASS Healing Ruby II dispatch
+PASS Healing Ruby II self target preserved
+PASS Healing Ruby I interactive local dispatch
+PASS interactive MSA waits for outgoing confirmation
+PASS Healing Ruby I forwards resolved explicit target
+PASS interactive dispatch consumed once
+PASS DUO mode toggle
+PASS DUO native snapshot selected
+PASS DUO remote click submitted
+PASS DUO action executes only on peer
+PASS DUO dispatch acknowledged
+PASS DUO local summon dispatch
+PASS DUO local action does not forward
+PASS DUO multiple-peer guard
+PASS MSA multiple-ready-peer dispatch
+PASS MSA addressed per ready peer
+PASS action accepted with lost ACK
+PASS transport accepted but ACK pending
+PASS automatic timeout and cleanup
+PASS late ACK ignored; no automatic retry
+PASS pre-restart action accepted
+PASS offline peer removed
+PASS offline action withheld
+PASS new process rediscovered and handshake restored
+PASS old addressed action rejected by new session
+PASS new session action accepted
+PASS new session action acknowledged
+PASS listener liveness expires with process online
+PASS same-PID listener restart recovers readiness
+PASS retired session hello rejected
+PASS oversized action rejected before send
+PASS oversized outbound cleanup
+PASS oversized inbound rejected before decode
+PASS malformed JSON contained
+PASS false native send handled
+PASS valid message after rejection
+PASS valid recovery acknowledged
+[SMNBar] Native IPC unavailable; local actions remain usable.
+PASS IPC registration failure exposed
+PASS local action works without IPC
+PASS local MSA dispatch while peer chat active
+PASS remote chat guard preserved
+PASS DUO nonzero recast preserved in compact snapshot
+PASS DUO zero recasts omitted without oversizing state
+PASS DUO same-zone selection invalidated on peer zone change
+PASS new zone session handshakes
+PASS DUO does not select different-zone peer
+PASS DUO action with snapshot pet identity submitted
+PASS DUO changed pet prevents stale action
+PASS incompatible protocol version rejected
+PASS unresponsive peer state reported
+PASS MSA local action preserved when peer unresponsive
+PASS no-ready-peer diagnostic counter
+PASS pending acknowledgment capacity bounded
+PASS pending overflow withheld
+PASS bounded pending requests expire without retries
+PASS entrypoint version updated
+PASS startup DUAL and legacy appearance preference loading
+PASS legacy preferences default Target Sync off
+PASS settings Target Sync toggle on
+PASS Party Leader dropdown selection
+PASS toggle off retains leader
+PASS new preferences default enabled
+PASS DUAL label and header
+PASS mode control minimum width
+PASS LOCAL command is local only
+PASS LOCAL and REMOTE labels and tooltip
+PASS independent headers display local and remote HP
+PASS settings avatar filter independent of HP
+PASS header master preserves child preferences
+PASS disabled child setting cannot change while headers hidden
+PASS settings HP filter independent of avatar name
+PASS Layout sidebar exposes all presets
+PASS sidebar preset retains existing values
+PASS native slider applies preference
+PASS opacity slider respects range
+PASS slider failure uses existing increment fallback
+PASS fallback decrement works
+PASS About page displays version without other controls
+PASS sidebar footer restores existing defaults
+PASS sidebar Close closes settings
+PASS menu style and window stacks balanced
+PASS LOCAL command idempotent
+PASS DUAL command case-insensitive
+PASS DUAL command idempotent
+PASS removed or indicator command rejected: sync
+PASS removed or indicator command rejected: duo
+PASS removed or indicator command rejected: msa
+PASS removed or indicator command rejected: remote
+PASS blocked command does not change mode
+PASS help includes canonical commands only
+PASS GUI DUAL button toggles to LOCAL
+PASS GUI LOCAL button toggles to DUAL
+PASS slash mode change cancels armed shortcut
+PASS new shortcut press works after mode change
+PASS busy state established by actual action controller
+PASS busy slash mode switch refused
+PASS busy GUI mode switch refused
+PASS SOLO disables IPC without interrupting local action
+PASS SOLO indicator and no-pet header
+PASS LOCAL cannot override disabled Multibox
+PASS DUAL cannot override disabled Multibox
+PASS SOLO IPC status
+PASS SOLO rejects direct inbound action
+PASS appearance reset preserves Multibox
+PASS reenabling restores DUAL
+PASS reenabling restores bidirectional peer discovery
+PASS settings Multibox toggle stops IPC
+PASS settings Multibox toggle restarts IPC
+PASS explicit multibox off
+PASS invalid leader preference rejected
+PASS command listener removed; preferences saved
+PASS reload preserves SOLO preference
+PASS Target Sync preferences survive reload
+PASS spirit normalization and valid zero HP
+PASS invalid HP omitted
+PASS nonnumeric HP omitted
+PASS HP independent of pet-name filter
+PASS no pet suppresses HP
+PASS unavailable state does not claim no pet
+PASS remote snapshot carries HP
+PASS remote HP refresh preserves zero
+PASS missing remote HP supported
+PASS remote release clears HP
+PASS remote new pet HP
+PASS expired snapshot hidden
+PASS SOLO local summon works
+PASS SOLO local action sends no IPC
+PASS mixed current/baseline handshake
+PASS mixed-version LOCAL toggle
+PASS mixed-version snapshot
+PASS mixed-version remote action submitted
+PASS mixed-version remote action dispatched and acknowledged
+PASS legacy-version coordinated action submitted
+PASS legacy to new DUAL dispatch and ACK
+TOTAL 148 checks passed

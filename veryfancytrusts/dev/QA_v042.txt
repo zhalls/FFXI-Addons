@@ -1,0 +1,12 @@
+FancyTrusts Native v0.4.2 - Offline QA
+574 checks passed
+Zeid II / Ayame: Ground Strike -> Tachi: Kasha = Light
+Zeid II / Ayame: Ground Strike -> Tachi: Gekko = Distortion
+115 integration assertions passed (mock runtime and GUI)
+131 total integration assertions passed including actual entrypoint smoke test
+44 persistence assertions passed (official VanaCore settings.lua, supplied JSON, mocked filesystem and game)
+160 v0.4.2 assertions passed; 120/120 unique source/observed name-model identities; 19 previously live-validated
+Total: 909 assertions (574 foundation + 131 integration + 44 persistence + 160 v0.4.2).
+Native VanaCore game and GUI mocked; actual settings codec/store used for persistence. Native rendering, new identity capture and full historical management suite not live-tested.
+v0.4.1 original archive SHA256:
+77a12a4d349802fc359cce31523a016263898d8b604489fad81d834f956ed41b  /mnt/data/FancyTrusts_Native_0.4.1.zip

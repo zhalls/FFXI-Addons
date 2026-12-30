@@ -1,0 +1,1049 @@
+{
+  "source_sha256": {
+    "catseyexi-base.zip": "317319b4c9461386e147f07ad05bb71b4d542e5ac3bdd618ba23130567f1cb28",
+    "VanaCore-0.9.104.zip": "17b6c0a21468d1833ac828307d194566792a7624b6a8ad71066eaffc3ad923cc"
+  },
+  "trusts": 120,
+  "populated_source_lists": 47,
+  "source_assignments": 158,
+  "observed_assignments": 6,
+  "unresolved_assignments": [],
+  "property_conflicts": [
+    [
+      "npc:1395",
+      "Amatsu: Tsukikage",
+      [
+        "Fragmentation",
+        "Detonation"
+      ],
+      [
+        "Darkness",
+        "Fragmentation"
+      ]
+    ],
+    [
+      "npc:3198",
+      "Grapeshot",
+      [
+        "Liquefaction",
+        "Compression"
+      ],
+      [
+        "Reverberation",
+        "Transfixion"
+      ]
+    ],
+    [
+      "npc:3199",
+      "Pirate Pummel",
+      [
+        "Gravitation"
+      ],
+      [
+        "Fusion",
+        "Impaction"
+      ]
+    ],
+    [
+      "npc:3200",
+      "Powder Keg",
+      [
+        "Reverberation",
+        "Transfixion"
+      ],
+      [
+        "Fusion",
+        "Compression"
+      ]
+    ],
+    [
+      "npc:3201",
+      "Walk the Plank",
+      [
+        "Fusion"
+      ],
+      [
+        "Light",
+        "Distortion"
+      ]
+    ],
+    [
+      "npc:3215",
+      "Peacebreaker",
+      [],
+      [
+        "Distortion",
+        "Reverberation"
+      ]
+    ],
+    [
+      "npc:3231",
+      "Debonair Rush",
+      [],
+      [
+        "Scission",
+        "Detonation"
+      ]
+    ],
+    [
+      "npc:3232",
+      "Iridal Pierce",
+      [],
+      [
+        "Light",
+        "Fragmentation"
+      ]
+    ],
+    [
+      "npc:3233",
+      "Lunar Revolution",
+      [],
+      [
+        "Gravitation",
+        "Reverberation"
+      ]
+    ],
+    [
+      "npc:3236",
+      "Knuckle Sandwich",
+      [
+        "Fusion",
+        "Compression",
+        "Impaction"
+      ],
+      [
+        "Fusion",
+        "Compression"
+      ]
+    ],
+    [
+      "npc:3261",
+      "Bomb Toss",
+      [
+        "Liquefaction",
+        "Detonation"
+      ],
+      [
+        "Liquefaction"
+      ]
+    ],
+    [
+      "npc:3263",
+      "Bear Killer",
+      [],
+      [
+        "Reverberation",
+        "Impaction"
+      ]
+    ],
+    [
+      "npc:3336",
+      "Howling Moon",
+      [],
+      [
+        "Darkness",
+        "Distortion"
+      ]
+    ],
+    [
+      "npc:3466",
+      "Paralyzing Microtube",
+      [
+        "Induration",
+        "Reverberation"
+      ],
+      [
+        "Induration"
+      ]
+    ],
+    [
+      "npc:3491",
+      "Grapeshot",
+      [
+        "Liquefaction",
+        "Compression"
+      ],
+      [
+        "Reverberation",
+        "Transfixion"
+      ]
+    ],
+    [
+      "npc:3492",
+      "Pirate Pummel",
+      [
+        "Gravitation"
+      ],
+      [
+        "Fusion",
+        "Impaction"
+      ]
+    ],
+    [
+      "npc:3493",
+      "Powder Keg",
+      [
+        "Reverberation",
+        "Transfixion"
+      ],
+      [
+        "Fusion",
+        "Compression"
+      ]
+    ],
+    [
+      "npc:3494",
+      "Walk the Plank",
+      [
+        "Fusion"
+      ],
+      [
+        "Light",
+        "Distortion"
+      ]
+    ]
+  ],
+  "rules": 29,
+  "coverage": [
+    {
+      "id": 896,
+      "name": "Shantotto",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 897,
+      "name": "Naji",
+      "source_count": 3,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 898,
+      "name": "Kupipi",
+      "source_count": 2,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 899,
+      "name": "Excenmille",
+      "source_count": 3,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 900,
+      "name": "Ayame",
+      "source_count": 8,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 901,
+      "name": "Nanaa Mihgo",
+      "source_count": 3,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 902,
+      "name": "Curilla",
+      "source_count": 3,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 903,
+      "name": "Volker",
+      "source_count": 4,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 904,
+      "name": "Ajido-Marujido",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 905,
+      "name": "Trion",
+      "source_count": 5,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 906,
+      "name": "Zeid",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 907,
+      "name": "Lion",
+      "source_count": 4,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 908,
+      "name": "Tenzen",
+      "source_count": 6,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 909,
+      "name": "Mihli Aliapoh",
+      "source_count": 4,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 910,
+      "name": "Valaineral",
+      "source_count": 4,
+      "observed_count": 1,
+      "script_found": true
+    },
+    {
+      "id": 911,
+      "name": "Joachim",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 912,
+      "name": "Naja Salaheem",
+      "source_count": 4,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 913,
+      "name": "Prishe",
+      "source_count": 3,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 914,
+      "name": "Ulmia",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 915,
+      "name": "Shikaree Z",
+      "source_count": 4,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 916,
+      "name": "Cherukiki",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 917,
+      "name": "Iron Eater",
+      "source_count": 3,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 918,
+      "name": "Gessho",
+      "source_count": 5,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 919,
+      "name": "Gadalar",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 920,
+      "name": "Rainemard",
+      "source_count": 4,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 921,
+      "name": "Ingrid",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 922,
+      "name": "Lehko Habhoka",
+      "source_count": 4,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 923,
+      "name": "Nashmeira",
+      "source_count": 1,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 924,
+      "name": "Zazarg",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 925,
+      "name": "Ovjang",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 926,
+      "name": "Mnejing",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 927,
+      "name": "Sakura",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 928,
+      "name": "Luzaf",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 929,
+      "name": "Najelith",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 930,
+      "name": "Aldo",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 931,
+      "name": "Moogle",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 932,
+      "name": "Fablinix",
+      "source_count": 2,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 933,
+      "name": "Maat",
+      "source_count": 6,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 934,
+      "name": "D Shantotto",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 935,
+      "name": "Star Sibyl",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 936,
+      "name": "Karaha-Baruha",
+      "source_count": 4,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 937,
+      "name": "Cid",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 938,
+      "name": "Gilgamesh",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 939,
+      "name": "Areuhat",
+      "source_count": 5,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 940,
+      "name": "Semih Lafihna",
+      "source_count": 4,
+      "observed_count": 1,
+      "script_found": true
+    },
+    {
+      "id": 941,
+      "name": "Elivira",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 942,
+      "name": "Noillurie",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 943,
+      "name": "Lhu Mhakaracca",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 944,
+      "name": "Ferreous Coffin",
+      "source_count": 1,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 945,
+      "name": "Lilisette",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 946,
+      "name": "Mumor",
+      "source_count": 1,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 947,
+      "name": "Uka Totlihn",
+      "source_count": 1,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 948,
+      "name": "Klara",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 949,
+      "name": "Romaa Mihgo",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 950,
+      "name": "Kuyin Hathdenna",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 951,
+      "name": "Rahal",
+      "source_count": 4,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 952,
+      "name": "Koru-Moru",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 953,
+      "name": "Pieuje (UC)",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 954,
+      "name": "I Shield (UC)",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 955,
+      "name": "Apururu (UC)",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 956,
+      "name": "Jakoh (UC)",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 957,
+      "name": "Flaviria (UC)",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 958,
+      "name": "Babban",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 959,
+      "name": "Abenzio",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 960,
+      "name": "Rughadjeen",
+      "source_count": 4,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 961,
+      "name": "Kukki-Chebukki",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 962,
+      "name": "Margret",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 963,
+      "name": "Chacharoon",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 964,
+      "name": "Lhe Lhangavo",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 965,
+      "name": "Arciela",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 966,
+      "name": "Mayakov",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 967,
+      "name": "Qultada",
+      "source_count": 4,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 968,
+      "name": "Adelheid",
+      "source_count": 4,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 969,
+      "name": "Amchuchu",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 970,
+      "name": "Brygid",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 971,
+      "name": "Mildaurion",
+      "source_count": 4,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 972,
+      "name": "Halver",
+      "source_count": 0,
+      "observed_count": 3,
+      "script_found": true
+    },
+    {
+      "id": 973,
+      "name": "Rongelouts",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 974,
+      "name": "Leonoyne",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 975,
+      "name": "Maximilian",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 976,
+      "name": "Kayeel-Payeel",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 977,
+      "name": "Robel-Akbel",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 978,
+      "name": "Kupofried",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 979,
+      "name": "Selh Teus",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 980,
+      "name": "Yoran-Oran (UC)",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 981,
+      "name": "Sylvie (UC)",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 982,
+      "name": "Abquhbah",
+      "source_count": 3,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 983,
+      "name": "Balamor",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 984,
+      "name": "August",
+      "source_count": 1,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 985,
+      "name": "Rosulatia",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 986,
+      "name": "Teodor",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 987,
+      "name": "Ullegore",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 988,
+      "name": "Makki-Chebukki",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 989,
+      "name": "King Of Hearts",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 990,
+      "name": "Morimar",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 991,
+      "name": "Darrcuiln",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 992,
+      "name": "Aahm",
+      "source_count": 3,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 993,
+      "name": "Aaev",
+      "source_count": 4,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 994,
+      "name": "Aamr",
+      "source_count": 4,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 995,
+      "name": "Aatt",
+      "source_count": 2,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 996,
+      "name": "Aagk",
+      "source_count": 5,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 997,
+      "name": "Iroha",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 998,
+      "name": "Ygnas",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 999,
+      "name": "Monberaux",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 1004,
+      "name": "Excenmille S",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 1005,
+      "name": "Ayame (UC)",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 1006,
+      "name": "Maat (UC)",
+      "source_count": 1,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 1007,
+      "name": "Aldo (UC)",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 1008,
+      "name": "Naja (UC)",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 1009,
+      "name": "Lion II",
+      "source_count": 4,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 1010,
+      "name": "Zeid II",
+      "source_count": 1,
+      "observed_count": 1,
+      "script_found": true
+    },
+    {
+      "id": 1011,
+      "name": "Prishe II",
+      "source_count": 3,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 1012,
+      "name": "Nashmeira II",
+      "source_count": 1,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 1013,
+      "name": "Lilisette II",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 1014,
+      "name": "Tenzen II",
+      "source_count": 1,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 1015,
+      "name": "Mumor II",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 1016,
+      "name": "Ingrid II",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 1017,
+      "name": "Arciela II",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 1018,
+      "name": "Iroha II",
+      "source_count": 0,
+      "observed_count": 0,
+      "script_found": true
+    },
+    {
+      "id": 1019,
+      "name": "Shantotto II",
+      "source_count": 4,
+      "observed_count": 0,
+      "script_found": true
+    }
+  ]
+}
