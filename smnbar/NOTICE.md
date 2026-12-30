@@ -23,13 +23,9 @@ See [LICENSE](LICENSE) for the complete license terms.
 
 ## Artwork
 
-The following artwork notice has been retained from the original SMNBar project:
+The 127 toolbar icons are inherited unchanged from the original SMNBar project. The original author identified them as Square Enix artwork from the official [FFXIV Fan Kit icon compilation](https://na.finalfantasyxiv.com/lodestone/special/fankit/icon/).
 
-> All ability toolbar icons are property of Square Enix
->
-> https://na.finalfantasyxiv.com/lodestone/special/fankit/icon/
-
-Inherited artwork remains the property of its respective rights holders and is not covered by SMNBar's software license. Public redistribution permission for the inherited artwork has not been independently verified.
+SMNBar is a non-commercial, player-created FFXI addon. The icons remain Square Enix property; the repository's Apache-2.0 license covers the addon code, not the artwork.
 
 ## Third-party software
 
