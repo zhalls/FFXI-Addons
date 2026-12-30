@@ -18,11 +18,11 @@ This repository focuses on improving the FFXI gameplay experience through intuit
 
 ## Compatibility
 
-Refer to each addon's documentation for specific requirements, dependencies, compatibility limitations, and installation instructions.
+CatsEyeXI is the confirmed target environment for these addons. Compatibility with other FFXI servers or server/client combinations has not been verified. Refer to each addon's documentation for specific runtime requirements, dependencies, compatibility limitations, and installation instructions.
 
 ## Downloads and Installation
 
-Versioned addon packages are available through the [Releases](https://github.com/zhalls/FFXI-Addons/releases) page.
+Published versioned addon packages appear on the [Releases](https://github.com/zhalls/FFXI-Addons/releases) page. If no packages are listed, none have been published; draft packages become public only after review and manual publication.
 
 Each addon includes its own documentation covering installation, configuration, commands, and supported functionality.
 
@@ -30,30 +30,18 @@ The main branch contains the repository's source code and documentation.
 
 ### Maintainer: draft releases
 
-To prepare a release, update the addon's version and changelog, commit the intended source, then create and push a tag using four numeric version components:
+To prepare a release, update the addon's version and changelog, commit the intended source, then create and push a tag using four numeric version components. The tag version must exactly match `addon.version` in the addon's Lua entrypoint; the workflow rejects mismatches.
 
 - `smnbar-vX.Y.Z.W` creates `SMNBar_vX.Y.Z.W.zip` and a draft named `SMNBar vX.Y.Z.W`.
-- `veryfancytrusts-vX.Y.Z.W` creates `VeryFancyTrusts_X.Y.Z.W.zip` and a draft named `VeryFancyTrusts vX.Y.Z.W`.
+- `veryfancytrusts-vX.Y.Z.W` creates `VeryFancyTrusts_vX.Y.Z.W.zip` and a draft named `VeryFancyTrusts vX.Y.Z.W`.
 
 The `Addon draft releases` workflow packages the complete tagged addon directory, retaining that directory as the ZIP's top-level folder, and opens a **draft** release with installation and documentation links. Review the draft and download/test its ZIP before publishing it manually. The workflow does not publish releases; malformed versions or duplicate release tags fail rather than being published or overwritten.
-
-## Development Philosophy
-
-Development across this repository emphasizes:
-
-- **Performance** — Efficient resource usage and reduced unnecessary processing.
-- **Reliability** — Predictable behavior, state validation, and defensive programming.
-- **Native integration** — Prefer native APIs over unnecessary external dependencies.
-- **Usability** — Intuitive interfaces and practical gameplay improvements.
-- **Maintainability** — Clear documentation, modular code, and consistent versioning.
-- **Validation** — In-game testing and API-driven diagnostics.
-
 
 ## Support and Feedback
 
 Use the repository's [Issues](https://github.com/zhalls/FFXI-Addons/issues) page to report bugs, request features, or provide feedback.
 
-When reporting an issue, include the addon name, version, client environment, and steps to reproduce the problem.
+Choose the **Bug report** or **Feature request** form for those requests. For other feedback, free-form issues remain available. Include the addon name, version, client environment, and reproduction steps when relevant.
 
 ## Licensing
 

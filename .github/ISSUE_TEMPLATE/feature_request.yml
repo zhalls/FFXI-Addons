@@ -1,0 +1,38 @@
+name: Feature request
+description: Suggest an improvement to an addon.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: dropdown
+    id: addon
+    attributes:
+      label: Addon
+      options:
+        - SMNBar
+        - VeryFancyTrusts
+        - Both
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: summary
+    attributes:
+      label: Feature summary
+      description: What would you like the addon to do?
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What problem would this solve, or when would you use it?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Suggested solution
+      description: Describe how you imagine it could work, if you have an idea.
+    validations:
+      required: false

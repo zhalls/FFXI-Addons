@@ -48,9 +48,13 @@ These tests establish behavior under controlled conditions, not successful live 
 
 131 standalone checks and seven additional mixed-build checks passed (138 combined). `texlua tests/target_sync_mock.lua` passed 34 additional checks. See the recorded results in `tests/`. For optional mixed-build checks, pass the extracted v4.4.2.1 `smnbar` directory to `texlua tests/native_ipc_mock.lua`. Private routes `msa` and `duo` retain protocol version 1; matching builds remain recommended for live gameplay.
 
-## Settings sidebar verification (v4.4.2.3)
+## Settings sidebar regression procedure (v4.4.2.3)
 
 141 standalone checks, seven additional mixed-build checks against v4.4.2.2 (148 combined), and 34 dedicated Target Sync checks passed. The regression harness exercises sidebar navigation, presets, slider mutation, +/- fallback, restore defaults, closing the menu and balanced GUI stacks. These are mocked APIs, not native rendering tests.
+
+The latest rerun on Lua 5.5.0 passed the 141 standalone checks and 34 Target Sync checks. It did not rerun the seven mixed-build checks; the 148 combined result above is the previously recorded run.
+
+The maintainer reports that in-game acceptance passed, including the settings menu. Individual scenarios were not itemized, so the checklist below is a reusable procedure rather than a record of completed cases.
 
 - [ ] Open `/smnbar`, inspect all five pages, confirm text and controls fit at the current resolution.
 - [ ] Test sliders, switches, presets, party leader dropdown, closing/reopening, and persistence across reload.

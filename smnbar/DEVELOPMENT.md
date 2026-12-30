@@ -956,7 +956,7 @@ Changes to SMNBar should be tested against the systems they affect.
 
 This checklist identifies areas to verify. It is not a record of completed tests for the current release.
 
-### Current validation status
+### Historical validation context
 
 SMNBar v4.4.0.0 successfully completed live two-client regression testing and resource-profiling scenarios on CatsEyeXI using VanaCore 0.9.101, without MultiSend.
 

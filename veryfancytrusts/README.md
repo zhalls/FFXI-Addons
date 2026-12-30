@@ -2,13 +2,15 @@
 
 Native VanaCore addon for FFXI Trust management and intelligence, targeting CatsEyeXI and VanaCore 0.9.104. Inspired by Arielfy's original Ashita FancyTrusts v0.3.1. The independent native lineage starts at v0.1.0; v0.4.3 is the first release distributed under the VeryFancyTrusts name. Earlier releases were distributed as FancyTrusts Native; their archives remain unchanged. See CHANGELOG.md and docs/LINEAGE.md.
 
+CatsEyeXI is the confirmed target environment; compatibility with other FFXI servers or server/client combinations has not been verified.
+
 ## Install / upgrade (out of combat)
 
 1. Back up any existing `fancytrusts_native` and `veryfancytrusts` addon folders and their settings directories. Keep the legacy addon and settings intact until migration is verified.
 2. In FFXI chat run `/addon unload fancytrusts_native`. Also unload the original Ashita FancyTrusts if loaded. Do not run both native generations concurrently.
-3. Extract the entire `veryfancytrusts` folder from `VeryFancyTrusts_0.4.8.0.zip` into the same **native addons** directory containing the old addon (not over its folder).
+3. Extract the entire `veryfancytrusts` folder from the latest published `VeryFancyTrusts_vX.Y.Z.W.zip` into the same **native addons** directory containing the old addon (not over its folder). If no package is listed, download the repository source and use its `veryfancytrusts` folder.
 4. `/addon load veryfancytrusts`, then `/vft show` (or `/vft` to toggle). `/veryfancytrusts show` and `/ftn show` are supported. `/fancytrusts` is intentionally not claimed, to avoid conflicting with the original addon. `/addon unload veryfancytrusts` unloads the new build.
-5. Check max Trusts (previously 4 for the test character), presets, opacity, and Valaineral's six WS rows. If a migration error is printed, stop and retain both settings directories. Do not delete or overwrite them.
+5. Check the Trust limit, presets, opacity, and Valaineral's six weapon-skill rows. If a migration error is printed, stop and retain both settings directories. Do not delete or overwrite them.
 
 ### Migration
 
@@ -16,17 +18,9 @@ Before registering settings, `settings_migration.lua` copies missing global sett
 
 To roll back a VeryFancyTrusts update, unload the addon and restore the saved pre-update `veryfancytrusts` folder and matching settings backup. To return to FancyTrusts Native, unload `veryfancytrusts` and load the preserved `fancytrusts_native` addon with `/ftn`. Its settings remain in the old namespace; VeryFancyTrusts changes do not sync backward. Do not load both generations at once.
 
-## Release scope
+## Current release
 
-0.4.8.0 opens in Compact Mode by default, adds compact branding beside Expanded Mode, removes the Preset label and removes expandable Skillchains help. The last preset selection is retained. See docs/GUI_0480.md.
-
-0.4.7.1 adds a dedicated Compact Mode, a full-height scrolling Trust Library, and side-by-side pairing comparison. See docs/GUI_COMPACT_0471.md.
-
-0.4.6 removes nested Trust-name controls, retains details on hover, repositions preset actions, adds responsive Skillchains summaries and strengthens input contrast. Existing help text remains unchanged pending a separate content review. See docs/GUI_POLISH_046.md.
-
-0.4.5 adds responsive column budgets, a compact Trusts toolbar, adaptive preset panes, semantic Skillchains colors and structured Party Analysis with help. See docs/GUI_LAYOUT_045.md.
-
-0.4.4 adds a scoped midnight/amethyst GUI theme, Inter typography, density preference, party gauges, expanded weapon skill details and bundled evidence. 16 imported observations across seven Trusts yield 163 unified rows; Sanguine Blade is the only new assignment. Personal observations remain independent. See docs/GUI_DESIGN_SYSTEM.md and GUI_SOURCE_REVIEW.md for delivered and deferred features. 0.4.4 and 0.4.5 were visually reviewed in-game; the maintainer reports the current v0.4.8.0 build passed in-game acceptance. No change to summon/release logic, server AI or generated metadata.
+v0.4.8.0 opens in Compact Mode by default and retains the last preset selection. See [CHANGELOG.md](CHANGELOG.md) for the complete version history and [docs/GUI_0480.md](docs/GUI_0480.md) for release details. The maintainer reports that v0.4.8.0 passed in-game acceptance; see [QA.txt](QA.txt) for recorded test results.
 
 ## Maintainer documentation
 

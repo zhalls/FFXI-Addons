@@ -121,4 +121,4 @@ Please obtain external software through its respective authorized distribution c
 
 For additional licensing and attribution information, see [NOTICE.md](NOTICE.md).
 
-The v4.4.2.3 sidebar settings presentation uses existing ImGui controls and styles; native slider compatibility and rendering remain to be verified in-game. No new dependency is introduced.
+The v4.4.2.3 sidebar settings presentation uses existing ImGui controls and styles. The maintainer reports that the build passed in-game acceptance, including the settings menu; no new dependency is introduced.

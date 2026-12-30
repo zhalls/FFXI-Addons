@@ -16,7 +16,7 @@ Current public terminology is used throughout this history: **DUAL** means coord
 - Redesigned only the `/smnbar` settings window with General, Layout, Multibox, Target Sync and About navigation, a dark slate palette, aligned controls and a persistent footer.
 - Added native integer sliders with existing increment/decrement controls as a compatibility fallback, colored On/Off buttons, and a consistently sized content area. Existing preference defaults, bounds, presets, commands and persistence remain intact.
 - No hotbar rendering, artwork, action dispatch, Target Sync behavior, native IPC or dependency changes. Immediate rollback: v4.4.2.2, reported working in-game by the maintainer.
-- 141 standalone regression checks, seven mixed-build checks against v4.4.2.2, and 34 Target Sync checks passed. Native settings rendering and slider binding require live verification.
+- 141 standalone regression checks, seven mixed-build checks against v4.4.2.2, and 34 Target Sync checks passed. The maintainer reports that v4.4.2.3 passed in-game acceptance, including the settings menu; individual scenarios were not itemized.
 
 ## v4.4.2.2 — Target Sync
 
