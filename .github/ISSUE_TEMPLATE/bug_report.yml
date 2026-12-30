@@ -1,0 +1,65 @@
+name: Bug report
+description: Report a problem with an addon.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: Include enough detail to reproduce the problem. If you are unsure of a value, say so.
+  - type: dropdown
+    id: addon
+    attributes:
+      label: Addon
+      options:
+        - SMNBar
+        - VeryFancyTrusts
+        - Both
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: addon_version
+    attributes:
+      label: Addon version
+      description: Use the version shown by the addon, for example 4.4.2.3.
+      placeholder: "4.4.2.3"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Game and addon environment
+      description: Include the server, client setup, and VanaCore version if known.
+      placeholder: "CatsEyeXI, VanaCore 0.9.x"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you do before the problem occurred?
+      placeholder: "1. ...\n2. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+      description: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: What happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs or screenshots
+      description: Add relevant error messages, logs, or screenshots. Remove personal information first.
+    validations:
+      required: false

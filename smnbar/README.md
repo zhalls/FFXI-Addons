@@ -6,35 +6,13 @@ SMNBar provides an interactive, state-aware graphical interface for managing ava
 
 Play a single Summoner, synchronize actions across multiple characters, or independently control two Summoners without ever leaving your active game window — all without MultiSend or other external command-routing plugins.
 
-### Under the hood
+## Play modes
 
-SMNBar goes beyond traditional command-driven hotbars. By leveraging VanaCore's native APIs and inter-client communication, it understands each Summoner's individual state, validates actions before execution and coordinates multiple characters without relying on external command routing.
-
-## One addon. Three ways to play.
-
-### SOLO — Play your way
-
-Disable Multibox in settings or use `/smnbar solo` to use a local-only configuration with no IPC discovery or remote actions. A customizable Summoner hotbar that puts your avatars, spirits, Blood Pacts and job abilities at your fingertips.
-
-Your hotbar adapts to the summons you've learned, the pet you have active and the abilities available to you. Switch between avatars, manage your abilities and enjoy a more intuitive Summoner experience without constantly navigating menus or juggling macros.
-
-### DUAL — Play together
-
-Bring your Summoners together under a single hotbar. Summon avatars, synchronize Blood Pacts and coordinate job abilities across multiple characters.
-
-DUAL goes beyond simply mirroring actions. Complementary Blood Pact pairings allow your Summoners to perform different, complementary abilities from a single input, while each character independently evaluates its own state, learned summons, available abilities and recasts.
-
-Your Summoners don't need identical capabilities to work together.
-
-### LOCAL / REMOTE — Play independently
-
-**Two Summoners. Two independent hotbars. One game window.**
-
-Take individual control of two Summoners without constantly switching between game clients. Each character has their own dynamic hotbar, reflecting their active summon, learned abilities and current availability.
-
-Keep Garuda on one character and Fenrir on another. Have one Summoner focus on offensive Blood Pacts while the other provides healing and support. How you play them is entirely up to you.
-
-Both DUAL and LOCAL are built directly into SMNBar using VanaCore's native inter-client communication. No MultiSend or external command-routing plugins required.
+| Mode | Use |
+|---|---|
+| SOLO | Use one Summoner locally, with Multibox and IPC disabled. |
+| DUAL | Coordinate supported actions across connected Summoners. |
+| LOCAL / REMOTE | Control two Summoners independently from one game window. |
 
 ## Features
 
@@ -233,7 +211,7 @@ MultiSend is no longer required. All multibox communication is handled natively 
 
 ### Installation
 
-1. Download and extract the latest SMNBar release.
+1. Download and extract the latest published `SMNBar_vX.Y.Z.W.zip` from Releases. If no package is listed, download the repository source and use its `smnbar` folder.
 2. Place the `smnbar` folder in your active Ashita-compatible addon directory.
 3. Load SMNBar using `/addon load smnbar`.
 4. Open `/smnbar` to explore the settings and customize your hotbar.
@@ -368,16 +346,6 @@ All appearance settings can also be adjusted through the in-game settings menu.
 You can also switch multibox modes directly from the hotbar when no local action is pending.
 
 **Migration:** `/smnbar dual` now selects coordinated control; use `/smnbar local` for independent control. The former `sync`, `msa` and `duo` commands have been removed. DUAL and LOCAL cannot override disabled Multibox.
-
-### Understanding your hotbar
-
-- Your currently deployed summon is dimmed by default, making it easier to identify at a glance.
-- Cooldown indicators help you keep track of ability availability.
-- Hovering over summon icons displays their recast information.
-- Complementary Blood Pact tooltips identify which ability your remote Summoners will attempt when playing in DUAL.
-- The REMOTE indicator provides remote character and connection information; it is not a separate gameplay mode.
-
-Prefer a cleaner hotbar? Keyboard shortcut labels can be hidden through the settings menu without removing cooldown indicators.
 
 ## Want to know more?
 

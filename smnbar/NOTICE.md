@@ -23,9 +23,11 @@ See [LICENSE](LICENSE) for the complete license terms.
 
 ## Artwork
 
-The 127 toolbar icons are inherited unchanged from the original SMNBar project. The original author identified them as Square Enix artwork from the official [FFXIV Fan Kit icon compilation](https://na.finalfantasyxiv.com/lodestone/special/fankit/icon/).
+The 127 toolbar icons are inherited unchanged from the original SMNBar project. All 127 files were verified byte-for-byte against the corresponding files in the documented upstream baseline, [ddumont/smnbar commit `2ab42b0`](https://github.com/ddumont/smnbar/commit/2ab42b0fa8389d06b3e1fbd403ae7ef615d79096).
 
-SMNBar is a non-commercial, player-created FFXI addon. The icons remain Square Enix property; the repository's Apache-2.0 license covers the addon code, not the artwork.
+The existing attribution records that the original author identified the icons as Square Enix artwork from the official [FFXIV Fan Kit icon compilation](https://na.finalfantasyxiv.com/lodestone/special/fankit/icon/). In a check on 2026-12-29, comparison against all six icon archives currently linked from that page found byte-identical matches for three files: `48/assault.png` (`attacker_stance.png`), `48/release.png` (`withdraw.png`), and `48/retreat.png` (`follow.png`). No byte-identical match was found for the other 124 icons. This comparison does not rule out resized, re-encoded, or historical source files, and the original source evidence for those files was not available to verify.
+
+The Fan Kit page links to Square Enix's [FFXIV Software License Agreement](https://support.na.square-enix.com/rule.php?id=5382&la=1&tag=software_en). This review does not determine whether that agreement authorizes redistribution of the artwork in this addon. The icons remain Square Enix property; the repository's Apache-2.0 license covers the addon code, not the artwork.
 
 ## Third-party software
 

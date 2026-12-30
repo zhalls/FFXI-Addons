@@ -1,3 +1,11 @@
+LATEST RERUN ENVIRONMENT
+Runtime: Lua 5.5.0
+VanaCore source: v0.9.108, commit 37469ab9f8f4fbb90c50f7c4525c6fd93519ecf9
+Source file: src/core/lua/settings.lua
+SHA-256: 27E42DF4E3A626851525676C545D1C15C76D4CE2F3B11704E6CA3D9929C006C1
+Result: all 1,395 assertions below passed.
+The settings.lua file is byte-identical in VanaCore v0.9.104. This test-source comparison does not identify the historical source snapshot used to derive addon metadata; see docs/LINEAGE.md.
+
 RUN dev/test_engine.lua
 574 checks passed
 Zeid II / Ayame: Ground Strike -> Tachi: Kasha = Light
