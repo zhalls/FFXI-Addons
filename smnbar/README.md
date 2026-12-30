@@ -49,11 +49,7 @@ SYNC is designed for players who want their Summoners working together.
 
 Select an avatar, execute a Blood Pact or use a supported job ability from your local hotbar, and SMNBar coordinates the corresponding actions across your connected Summoners.
 
-Each character remains responsible for its own actions. Differences in learned summons, active pets, ability availability and recasts are handled independently.
-
-For example, if you select Thunder Spirit but one of your Summoners hasn't learned it, that character won't release its current pet simply because another character is able to switch.
-
-SYNC brings your Summoners together without treating them as identical characters.
+Each character remains responsible for its own actions. Differences in learned summons, active pets, ability availability and recasts are handled independently: For example, if you select Thunder Spirit but one of your Summoners hasn't learned it, that character won't release its current pet simply because another character is able to switch.
 
 ### Complementary Blood Pacts
 
@@ -103,11 +99,9 @@ Hover over a paired Blood Pact to see its complementary ability.
 
 Sometimes you want your Summoners doing entirely different things.
 
-LOCAL brings a second, independently controlled Summoner hotbar into your active game window. Rather than broadcasting actions, you choose exactly which character performs each action.
+LOCAL / REMOTE mode brings a second, independently controlled Summoner hotbar into your active game window. You can now choose exactly which character performs each action. You can choose if the secondary hotbars expand upward or downward in the '/smnbar settings' menu. 
 
-Your remote hotbar reflects that character's own learned summons, active pet, Blood Pacts, job abilities and recast availability.
-
-Use LOCAL to:
+Use LOCAL / REMOTE mode to:
 
 - Keep different avatars summoned on each character.
 - Assign one Summoner to offensive Blood Pacts and another to healing or support.
@@ -121,14 +115,14 @@ Local keyboard shortcuts continue to control your local Summoner, while the remo
 
 Each Summoner uses its own current target when executing hostile abilities, allowing your characters to engage the same enemy or different enemies.
 
-Area healing abilities such as Healing Ruby II and Whispering Wind are handled automatically through self-targeting. Certain beneficial abilities that require individual target selection may still require interaction on the remote client.
+Area healing abilities such as Healing Ruby II and Whispering Wind are handled automatically through self-targeting. Certain beneficial abilities that require individual target selection may still require interaction on the remote client, although most are automated to auto-select for you. 
 
 ### A few things to know
 
-- LOCAL requires two connected Summoners in the same zone.
+- LOCAL / REMOTE mode requires two connected Summoners in the same zone.
 - Exactly one responding remote Summoner must be available.
 - Remote controls reflect the other character's state and become unavailable if the connection is lost or its information becomes outdated.
-- Switching between SYNC and LOCAL does not interrupt actions already accepted for execution.
+- Switching between SYNC and LOCAL / REMOTE does not interrupt actions already accepted for execution.
 
 ## Make it your own
 
