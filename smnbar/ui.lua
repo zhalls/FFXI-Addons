@@ -144,16 +144,16 @@ function ui:MainBar(ctrlDown, altDown, shiftDown, winDown, key)
   end
   begin_bar('smnbar', prefs.values.locked and bit.bor(FRAME_FLAGS, ImGuiWindowFlags_NoMove) or FRAME_FLAGS);
   local v=prefs.values
-  local mode=not v.multibox and 'SOLO' or (duo.enabled and 'LOCAL' or 'DUAL')
+  local mode=not v.multibox and 'SOLO' or (duo.enabled and 'LOCAL' or 'SYNC')
   local name=headers.LocalName(s)
-  local header=mode=='DUAL' and headers.Coordinated(name,ipc:ReadyNames()) or headers.Format(name,s,v)
+  local header=mode=='SYNC' and headers.Coordinated(name,ipc:ReadyNames()) or headers.Format(name,s,v)
   if v.headers then imgui.Text(header) end
   imgui.Indent(DRAG_W);
   local changed = false;
   if imgui.Button(mode, CONTROL_SIZE) and v.multibox then changed = duo:Toggle() end
   if imgui.IsItemHovered() then
     imgui.BeginTooltip(); imgui.Text(header);
-    imgui.Text(mode=='SOLO' and 'SOLO: local character only; Multibox disabled' or (actions:Busy() and 'Wait for local action to finish' or (mode=='LOCAL' and 'LOCAL: independent local / remote control; click for DUAL' or 'DUAL: coordinated actions; click for LOCAL'))); imgui.EndTooltip()
+    imgui.Text(mode=='SOLO' and 'SOLO: local character only; Multibox disabled' or (actions:Busy() and 'Wait for local action to finish' or (mode=='LOCAL' and 'LOCAL: independent local / remote control; click for SYNC' or 'SYNC: coordinated actions; click for LOCAL'))); imgui.EndTooltip()
   end
   X, Y = imgui.GetWindowPos();
   mini_x = X + WINDOW_PADDING[1] + DRAG_W + CONTROL_SIZE[1] + FRAME_PADDING_W * 2 + ITEM_SPACING_W - WINDOW_PADDING[1];

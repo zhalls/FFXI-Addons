@@ -340,7 +340,7 @@ do
   local function label(name) for _,x in ipairs(labels) do if x.label==name then return x end end end
   local function tip(word) for _,x in ipairs(tips) do if x:find(word,1,true) then return true end end end
   check(env.addon.version=='4.4.2.3','entrypoint version updated')
-  check(not a.duo.enabled and prefs.values.scale==80 and prefs.values.locked and prefs.values.mode==nil,'startup DUAL and legacy appearance preference loading')
+  check(not a.duo.enabled and prefs.values.scale==80 and prefs.values.locked and prefs.values.mode==nil,'startup SYNC and legacy appearance preference loading')
   check(not prefs.values.targetsync and prefs.values.partyleader=='None','legacy preferences default Target Sync off')
   command('/smnbar settings'); draw('Target Sync##nav'); draw('Off##targetsync'); check(prefs.values.targetsync,'settings Target Sync toggle on')
   draw('Market'); check(prefs.values.partyleader=='Market','Party Leader dropdown selection')
@@ -348,8 +348,8 @@ do
   command('/smnbar settings')
   check(prefs.values.headers and prefs.values.avatar and prefs.values.avatarhp and prefs.values.multibox,'new preferences default enabled')
   w:advance(0.5)
-  draw(); check(label('DUAL') and not label('REMOTE') and tip('coordinated actions') and tip('Lunez + Market'),'DUAL label and header')
-  check(label('DUAL').width>=64,'mode control minimum width')
+  draw(); check(label('SYNC') and not label('REMOTE') and tip('coordinated actions') and tip('Lunez + Market'),'SYNC label and header')
+  check(label('SYNC').width>=64,'mode control minimum width')
   check(command('/smnbar local') and a.duo.enabled and not b.duo.enabled,'LOCAL command is local only')
   b.pet={id=502,name='Fenrir',hpp=87}; a.pet={id=501,name='Garuda',hpp=63}; w:advance(1.3)
   draw(); check(label('LOCAL') and label('REMOTE') and tip('independent local / remote control'),'LOCAL and REMOTE labels and tooltip')
@@ -382,8 +382,8 @@ do
   for _,old in ipairs({'sync','duo','msa','remote'}) do check(command('/smnbar '..old) and not a.duo.enabled and logs[#logs]:find('Invalid command'),'removed or indicator command rejected: '..old) end
   check(command('/smnbar local',true) and not a.duo.enabled,'blocked command does not change mode')
   check(command('/smnbar help') and logs[#logs]:find('local') and logs[#logs]:find('dual') and not logs[#logs]:find('sync'),'help includes canonical commands only')
-  draw('DUAL'); check(a.duo.enabled,'GUI DUAL button toggles to LOCAL')
-  draw('LOCAL'); check(not a.duo.enabled,'GUI LOCAL button toggles to DUAL')
+  draw('SYNC'); check(a.duo.enabled,'GUI SYNC button toggles to LOCAL')
+  draw('LOCAL'); check(not a.duo.enabled,'GUI LOCAL button toggles to SYNC')
   local key=ashita_events.key_data
   t.PetButtons=function() return {{action=function() key_actions=key_actions+1 end}} end
   key({key=0x29,down=true}); command('/smnbar local'); key({key=0x29,down=false})
@@ -398,11 +398,11 @@ do
   check(command('/smnbar solo') and not a.duo.enabled and not a.ipc:Supported() and a.actions:Busy(),'SOLO disables IPC without interrupting local action')
   draw('SOLO'); check(label('SOLO') and not label('REMOTE') and not a.duo.enabled and tip('Lunez | No Pet'),'SOLO indicator and no-pet header')
   check(command('/smnbar local') and not a.duo.enabled and logs[#logs]:find('Multibox is disabled'),'LOCAL cannot override disabled Multibox')
-  check(command('/smnbar dual') and not a.ipc:Supported(),'DUAL cannot override disabled Multibox')
+  check(command('/smnbar dual') and not a.ipc:Supported(),'SYNC cannot override disabled Multibox')
   check(command('/smnbar ipc') and logs[#logs]:find('Multibox disabled'),'SOLO IPC status')
   check(not a.actions:ReceiveMSA({kind='summon',name='garuda',target_id=0},{id=2}),'SOLO rejects direct inbound action')
   check(command('/smnbar reset') and not prefs.values.multibox,'appearance reset preserves Multibox')
-  check(command('/smnbar multibox on') and a.ipc:Supported() and not a.duo.enabled,'reenabling restores DUAL')
+  check(command('/smnbar multibox on') and a.ipc:Supported() and not a.duo.enabled,'reenabling restores SYNC')
   w:advance(0.6); check(a.ipc:Ready(2) and b.ipc:Ready(1),'reenabling restores bidirectional peer discovery')
   command('/smnbar settings'); draw('Multibox##nav'); draw('On##multibox'); check(not prefs.values.multibox and not a.ipc:Supported(),'settings Multibox toggle stops IPC')
   draw('Off##multibox'); check(prefs.values.multibox and a.ipc:Supported(),'settings Multibox toggle restarts IPC'); command('/smnbar settings')

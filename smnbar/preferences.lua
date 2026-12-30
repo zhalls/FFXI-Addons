@@ -179,7 +179,7 @@ function P:Draw(imgui, target_sync)
       elseif page=='Multibox' then
         heading(imgui,'Multibox','Coordinate multiple Summoners.')
         toggle(self,imgui,'multibox','Enable Multibox')
-        text_color(imgui,palette.muted,self.values.multibox and 'DUAL and LOCAL / REMOTE available.' or 'SOLO mode; native IPC disabled.')
+        text_color(imgui,palette.muted,self.values.multibox and 'SYNC and LOCAL / REMOTE available.' or 'SOLO mode; native IPC disabled.')
       elseif page=='Target Sync' then
         heading(imgui,'Target Sync','Mirror a selected party member.')
         toggle(self,imgui,'targetsync','Enable Target Sync')

@@ -65,7 +65,7 @@ The maintainer reports that in-game acceptance passed, including the settings me
 - [ ] On Market, enable Target Sync and select Lunez; verify target changes, manual override when disabled, and persistence after reload.
 - [ ] Test hostile, friendly, NPC and cleared leader targets; cleared target must preserve the follower target.
 - [ ] Test menu/subtarget protection, local action locks, engaged/dead follower, party departure/rejoin and zoning.
-- [ ] Confirm DUAL, LOCAL / REMOTE and SOLO behavior and unchanged Blood Pact dispatch. Test manual casting separately; no independent manual-cast tracker is implemented.
+- [ ] Confirm SYNC, LOCAL / REMOTE and SOLO behavior and unchanged Blood Pact dispatch. Test manual casting separately; no independent manual-cast tracker is implemented.
 - [ ] Confirm native dropdown rendering and settings reset. Test failed acquisition retry if reproducible.
 
 ## Live gameplay regression
@@ -88,7 +88,7 @@ The automated suite is useful for catching logic regressions, but the final test
 - [ ] Check job ability requirements, including Elemental Siphon and Mana Cede.
 - [ ] Check keyboard arming, modifier changes, chat input, focus loss and repeat-key handling.
 
-### Coordinated gameplay (DUAL)
+### Coordinated gameplay (SYNC)
 
 - [ ] Start with no pets and request a known summon. Each eligible character should summon once.
 - [ ] Repeat with a spirit and an avatar swap.
@@ -125,11 +125,11 @@ The automated suite is useful for catching logic regressions, but the final test
 ## Targeted validation — character headers and Multibox (v4.4.2.x)
 
 - [ ] Back up preferences and install matching candidate builds on both clients with MultiSend unloaded.
-- [ ] Verify DUAL header, LOCAL / REMOTE labels, SOLO non-expansion and fit at normal scale, 50% and 150%.
+- [ ] Verify SYNC header, LOCAL / REMOTE labels, SOLO non-expansion and fit at normal scale, 50% and 150%.
 - [ ] Exercise all four settings, independent HP/name filters, no-pet and unavailable HP, and reload persistence. Reset must preserve Multibox.
 - [ ] Compare local and remote HP with in-game HP during damage, healing, regeneration, release, death and spirit/ avatar replacement. Check stale remote state clears.
 - [ ] Verify `/smnbar dual`, `/smnbar local`, `/smnbar solo`, `/smnbar multibox on`, `/smnbar multibox off`, `/smnbar help` and `/smnbar ipc`. Former aliases must be rejected.
-- [ ] Verify DUAL coordinated summons and complementary Blood Pacts; LOCAL/REMOTE independent commands; SOLO local-only actions, no IPC listener or discovery, no remote forwarding, and reconnect after enable.
+- [ ] Verify SYNC coordinated summons and complementary Blood Pacts; LOCAL/REMOTE independent commands; SOLO local-only actions, no IPC listener or discovery, no remote forwarding, and reconnect after enable.
 - [ ] Test toggling while a local action is in progress; existing local action should finish and deferred forwarding should not occur.
 - [ ] Verify old preferences load and new settings persist per character. Restore the rollback build listed below if necessary.
 
