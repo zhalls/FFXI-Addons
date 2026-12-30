@@ -4,32 +4,38 @@
 
 SMNBar provides an interactive, state-aware graphical interface for managing avatars, spirits, Blood Pacts and Summoner job abilities.
 
-Play a single Summoner, synchronize actions across multiple characters, or independently control two Summoners without ever leaving your active game window — all without MultiSend or other external command-routing plugins.
+Play as a single Summoner, coordinate actions between two characters, or control two Summoners independently from one game window—all without MultiSend or external command-routing plugins.
 
 ## Play modes
 
 | Mode | Use |
 |---|---|
-| SOLO | Use one Summoner locally, with Multibox and IPC disabled. |
-| DUAL | Coordinate supported actions across connected Summoners. |
+| SOLO | Turn off Multibox in settings to use one Summoner with IPC disabled. |
+| SYNC | Mirror supported actions between two characters; defined Blood Pact pairs use complementary abilities. |
 | LOCAL / REMOTE | Control two Summoners independently from one game window. |
 
 ## Features
 
-- **Adaptive hotbars** — See the avatars and spirits you've learned, with a Blood Pact hotbar that changes to match your active pet. Your job abilities are always within reach.
-- **Intelligent avatar switching** — Select a different summon and let SMNBar manage the Release and summoning sequence, checking that your character is ready before proceeding.
-- **Smarter ability targeting** — Offensive abilities use your current target, while supported area healing Blood Pacts use self-targeting to avoid unnecessary target selection. Individual beneficial abilities retain target selection where needed.
-- **Action awareness** — Keep track of cooldowns and ability availability at a glance. Built-in safeguards help prevent conflicting or unavailable actions.
-- **Keyboard and mouse controls** — Click your abilities or use keyboard shortcuts, with safeguards against accidental actions while chatting or switching game windows.
-- **Appearance and personalization** — Choose a layout preset or fine-tune your hotbar's size, spacing, opacity and behavior. Each character can have their own look.
+- **Adaptive hotbars** — Display only learned avatars and spirits.
+- **Dynamic Blood Pacts** — Automatically adapt abilities to your active summon.
+- **Intelligent summon switching** — Automate Release and resummoning sequences.
+- **Smart targeting** — Context-aware offensive and beneficial ability targeting.
+- **Target synchronization** — Mirror a selected party member's valid target.
+- **Multi-character coordination** — Control two Summoners from one client.
+- **Complementary Blood Pacts** — Pair abilities across two Summoners in SYNC mode.
+- **Native Multiboxing** — No additional plugins or MultiSend required.
+- **Flexible control modes** — Switch between SOLO, SYNC, and LOCAL / REMOTE.
+- **Cooldown tracking** — Monitor ability recasts and availability in real time.
+- **Action safeguards** — Prevent conflicting or unavailable actions.
+- **Summon validation** — Avoid releasing pets for unlearned summons.
+- **Keyboard and mouse support** — Execute actions through clicks or shortcuts.
+- **Input protection** — Prevent accidental actions during chat and window switching.
+- **Compact layouts** — Minimize screen usage with adaptive hotbar layouts.
+- **Appearance customization** — Adjust layout, size, spacing, and opacity.
+- **Graphical settings menu** — Configure SMNBar directly in-game.
+- **Per-character settings** — Maintain independent preferences for each character.
 
-## Multiboxing
-
-Multiboxing Summoners doesn't have to mean constantly switching windows, maintaining multiple sets of macros or broadcasting commands to every character.
-
-SMNBar brings multibox control directly into the hotbar, allowing you to play your Summoners together or independently. Both approaches are built around native VanaCore communication, with no additional command-routing plugins required.
-
-### Getting connected
+## Getting connected
 
 Getting your Summoners connected is simple. Enable Multibox and load matching versions of SMNBar on each character and allow a few seconds for the addons to discover one another.
 
@@ -37,9 +43,9 @@ There's no separate plugin to configure, character pairing to set up or command 
 
 Once connected, choose how you want to play.
 
-### DUAL — Better together
+## SYNC — Better together
 
-DUAL is designed for players who want their Summoners working together.
+SYNC is designed for players who want their Summoners working together.
 
 Select an avatar, execute a Blood Pact or use a supported job ability from your local hotbar, and SMNBar coordinates the corresponding actions across your connected Summoners.
 
@@ -47,9 +53,9 @@ Each character remains responsible for its own actions. Differences in learned s
 
 For example, if you select Thunder Spirit but one of your Summoners hasn't learned it, that character won't release its current pet simply because another character is able to switch.
 
-DUAL brings your Summoners together without treating them as identical characters.
+SYNC brings your Summoners together without treating them as identical characters.
 
-#### Complementary Blood Pacts
+### Complementary Blood Pacts
 
 Why use two Summoners to apply the same buff when they could be applying two different ones?
 
@@ -85,15 +91,15 @@ Blood Pacts without a complementary pairing are mirrored normally.
 
 Hover over a paired Blood Pact to see its complementary ability.
 
-#### A few things to know
+### A few things to know
 
 - Pet-specific Blood Pacts require matching active pets.
 - Release, Assault and Retreat can be coordinated across different pet types.
 - Each Summoner's individual recasts and ability availability still apply.
 - An action that succeeds on one character may be unavailable on another.
-- DUAL does not require your characters to be in the same party or zone, although normal gameplay restrictions still apply.
+- SYNC does not require your characters to be in the same party or zone, although normal gameplay restrictions still apply.
 
-### LOCAL / REMOTE — Divide and conquer
+## LOCAL / REMOTE — Divide and conquer
 
 Sometimes you want your Summoners doing entirely different things.
 
@@ -111,28 +117,18 @@ Use LOCAL to:
 
 Local keyboard shortcuts continue to control your local Summoner, while the remote hotbar is controlled with your mouse.
 
-#### Targeting
+### Targeting
 
 Each Summoner uses its own current target when executing hostile abilities, allowing your characters to engage the same enemy or different enemies.
 
 Area healing abilities such as Healing Ruby II and Whispering Wind are handled automatically through self-targeting. Certain beneficial abilities that require individual target selection may still require interaction on the remote client.
 
-#### A few things to know
+### A few things to know
 
 - LOCAL requires two connected Summoners in the same zone.
 - Exactly one responding remote Summoner must be available.
 - Remote controls reflect the other character's state and become unavailable if the connection is lost or its information becomes outdated.
-- Switching between DUAL and LOCAL does not interrupt actions already accepted for execution.
-
-### Staying connected
-
-SMNBar manages inter-client communication automatically. If your characters aren't connecting as expected, run `/smnbar ipc` to check their connection status.
-
-Your local hotbar remains functional even when another character is unavailable. Missed remote actions aren't automatically retried or queued for later execution.
-
-For more information about connectivity and compatibility, see [DEPENDENCIES.md](DEPENDENCIES.md) and [DEVELOPMENT.md](DEVELOPMENT.md).
-
-**Your Summoners, working together or independently. All from one addon.**
+- Switching between SYNC and LOCAL does not interrupt actions already accepted for execution.
 
 ## Make it your own
 
@@ -176,10 +172,10 @@ Customize how your hotbar behaves, not just how it looks.
 - **Hide unlearned summons** — Keep your hotbar focused on the avatars and spirits you've actually learned.
 - **Dim deployed summon** — Easily distinguish your currently active summon.
 - **Expand upward** — Choose whether your ability hotbars expand above or below your summon bar.
-- **Show character headers** — Display character names. DUAL lists the local character and ready peers; LOCAL, REMOTE and SOLO identify their respective character.
+- **Show character headers** — Display character names. SYNC lists the local character and ready peers; LOCAL, REMOTE and SOLO identify their respective character.
 - **Show active avatar in headers** — Include the active pet name or `No Pet` in independent and solo headers.
 - **Show avatar HP % in headers** — Include the native pet HP percentage, independently of the avatar-name filter. No HP is shown when no pet or valid HP is available.
-- **Multibox** — Enable DUAL and LOCAL / REMOTE; disable for non-expandable SOLO and stop native IPC. These four options default to On for new preferences; existing header visibility is preserved.
+- **Multibox** — Enable SYNC and LOCAL / REMOTE; disable for non-expandable SOLO and stop native IPC. These four options default to On for new preferences; existing header visibility is preserved.
 - **Lock hotbar position** — Keep your hotbar in place once you've found the perfect spot.
 - **Show keyboard shortcuts** — Display or hide keyboard shortcut labels for a cleaner interface. Cooldown indicators remain visible.
 
@@ -187,15 +183,11 @@ Customize how your hotbar behaves, not just how it looks.
 
 On the character that should mirror another player, open `/smnbar settings`, enable **Target Sync**, and select that player under **Party Leader**. For example, enable it on Market and select Lunez to mirror Lunez's target. The setting is off by default and saved per character; the selected leader need not be the actual party leader. Only members of the same six-person party are eligible, excluding yourself.
 
-Target Sync mirrors valid hostile, friendly and NPC targets without attacking, casting, following or sending IPC. It works independently of DUAL, LOCAL / REMOTE and SOLO. If the leader has no valid target, the follower keeps its existing target. Synchronization pauses during menus, subtarget selection, non-idle local status, loading/zoning and SMNBar action locks. Turn it off to restore unrestricted manual targeting. Restore defaults disables Target Sync and clears its leader.
+Target Sync mirrors valid hostile, friendly and NPC targets without attacking, casting, following or sending IPC. It works independently of SOLO, SYNC, and LOCAL / REMOTE. If the leader has no valid target, the follower keeps its existing target. Synchronization pauses during menus, subtarget selection, non-idle local status, loading/zoning and SMNBar action locks. Turn it off to restore unrestricted manual targeting. Restore defaults disables Target Sync and clears its leader.
 
 ### Your characters, your preferences
 
 Appearance, Multibox and Target Sync settings are automatically saved for each character, allowing you to maintain different layouts across your Summoners without reconfiguring the addon every time you log in.
-
-Experiment with different layouts, adjust individual settings or return to the original configuration using **Restore defaults** (the Multibox preference is preserved).
-
-With all header filters enabled, examples are `Lunez + Market` (DUAL), `Lunez | Garuda | 100%` (LOCAL or SOLO) and `Market | Fenrir | 87%` (REMOTE). No manual configuration file editing required.
 
 ## Requirements and installation
 
@@ -271,7 +263,7 @@ SMNBar is designed to work comfortably with both mouse and keyboard controls. Cl
 | Click an ability | Execute the selected Blood Pact or job ability. |
 | Hover over an icon | View ability details, availability, cooldowns and complementary Blood Pacts where applicable. |
 | Drag the hotbar | Reposition the interface using its left-hand drag region. |
-| Click the mode button | Switch between DUAL and LOCAL / REMOTE when Multibox is enabled; SOLO cannot expand. |
+| Click the mode button | Switch between SYNC and LOCAL / REMOTE when Multibox is enabled; SOLO cannot expand. |
 | Hover over REMOTE | View remote character information and connection status. |
 
 Your Blood Pact hotbar automatically adapts to your active summon. Hold either Shift key to reveal the elemental spirit palette and Summoner job abilities.
@@ -332,20 +324,9 @@ All SMNBar settings and commands apply to your local client.
 
 All appearance settings can also be adjusted through the in-game settings menu.
 
-#### Multibox commands
+#### Multibox modes
 
-| Command | Description |
-|---|---|
-| `/smnbar dual` | Enable coordinated Summoner control. |
-| `/smnbar local` | Enable independent LOCAL / REMOTE control. |
-| `/smnbar solo` | Disable Multibox and enter SOLO. |
-| `/smnbar multibox on` | Enable Multibox; restore DUAL if previously disabled. |
-| `/smnbar multibox off` | Disable Multibox and enter SOLO. |
-| `/smnbar ipc` | View inter-client connection status and diagnostics. |
-
-You can also switch multibox modes directly from the hotbar when no local action is pending.
-
-**Migration:** `/smnbar dual` now selects coordinated control; use `/smnbar local` for independent control. The former `sync`, `msa` and `duo` commands have been removed. DUAL and LOCAL cannot override disabled Multibox.
+Enable or disable Multibox in the in-game settings menu. When enabled, use the hotbar mode button to switch between SYNC and LOCAL / REMOTE.
 
 ## Want to know more?
 

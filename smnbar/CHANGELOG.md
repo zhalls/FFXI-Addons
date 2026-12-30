@@ -6,7 +6,7 @@ This changelog follows that development, documenting new features, improvements,
 
 Releases are listed newest first.
 
-Current public terminology is used throughout this history: **DUAL** means coordinated control, **LOCAL / REMOTE** means independent control, and **SOLO** means Multibox disabled (introduced in v4.4.2.0). Earlier labels were MSA / DUO and later SYNC / DUAL / REM. Historical command names and private protocol identifiers are retained where they matter; the old `dual` command selected independent control, not today's coordinated mode.
+Current public terminology is used where appropriate: **SYNC** means coordinated control, **LOCAL / REMOTE** means independent control, and **SOLO** means Multibox disabled (introduced in v4.4.2.0). DUAL was the previous label for coordinated control; earlier labels included MSA / DUO and, in v4.4.1.0, SYNC / DUAL / REM. Historical command names and private protocol identifiers are retained where they matter. The `/smnbar dual` command selected independent control in v4.4.1.0 and coordinated control in later versions.
 
 
 ---

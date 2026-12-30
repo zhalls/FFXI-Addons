@@ -69,13 +69,13 @@ PASS pending acknowledgment capacity bounded
 PASS pending overflow withheld
 PASS bounded pending requests expire without retries
 PASS entrypoint version updated
-PASS startup DUAL and legacy appearance preference loading
+PASS startup SYNC and legacy appearance preference loading
 PASS legacy preferences default Target Sync off
 PASS settings Target Sync toggle on
 PASS Party Leader dropdown selection
 PASS toggle off retains leader
 PASS new preferences default enabled
-PASS DUAL label and header
+PASS SYNC label and header
 PASS mode control minimum width
 PASS LOCAL command is local only
 PASS LOCAL and REMOTE labels and tooltip
@@ -103,8 +103,8 @@ PASS removed or indicator command rejected: msa
 PASS removed or indicator command rejected: remote
 PASS blocked command does not change mode
 PASS help includes canonical commands only
-PASS GUI DUAL button toggles to LOCAL
-PASS GUI LOCAL button toggles to DUAL
+PASS GUI SYNC button toggles to LOCAL
+PASS GUI LOCAL button toggles to SYNC
 PASS slash mode change cancels armed shortcut
 PASS new shortcut press works after mode change
 PASS busy state established by actual action controller
@@ -113,11 +113,11 @@ PASS busy GUI mode switch refused
 PASS SOLO disables IPC without interrupting local action
 PASS SOLO indicator and no-pet header
 PASS LOCAL cannot override disabled Multibox
-PASS DUAL cannot override disabled Multibox
+PASS SYNC cannot override disabled Multibox
 PASS SOLO IPC status
 PASS SOLO rejects direct inbound action
 PASS appearance reset preserves Multibox
-PASS reenabling restores DUAL
+PASS reenabling restores SYNC
 PASS reenabling restores bidirectional peer discovery
 PASS settings Multibox toggle stops IPC
 PASS settings Multibox toggle restarts IPC
@@ -146,5 +146,5 @@ PASS mixed-version snapshot
 PASS mixed-version remote action submitted
 PASS mixed-version remote action dispatched and acknowledged
 PASS legacy-version coordinated action submitted
-PASS legacy to new DUAL dispatch and ACK
+PASS legacy to new SYNC dispatch and ACK
 TOTAL 148 checks passed

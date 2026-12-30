@@ -51,7 +51,7 @@ These decisions are the starting point for future changes; revisit them delibera
 | Decision | Rationale |
 |---|---|
 | Native VanaCore IPC, private routes `msa` and `duo` | Remove external command routing while preserving protocol v1 compatibility. |
-| Public DUAL, LOCAL / REMOTE and SOLO terminology | Separate coordinated control, independent hotbars and disabled Multibox. Historical labels are mapped in [CHANGELOG.md](CHANGELOG.md). |
+| Public SYNC, LOCAL / REMOTE and SOLO terminology | Separate coordinated control, independent hotbars and disabled Multibox. Historical labels are mapped in [CHANGELOG.md](CHANGELOG.md). |
 | Receiver validates its own action | Characters can have different learned summons, pets, recasts and targets. |
 | Validate summon availability before Release | Prevent losing a usable pet when the requested summon is unavailable. |
 | Single-flight controller and no automatic remote retries | Avoid overlapping or duplicate actions when delivery is uncertain. |
@@ -485,7 +485,7 @@ Reset restores the appearance defaults without resetting ImGui-managed window po
 
 Preferences remain local to the executing client and are not forwarded to other characters.
 
-The Multibox preference is persisted per character; DUAL versus LOCAL is not. Existing appearance keys, including `headers`, retain their saved values; missing new keys inherit defaults. Reset preserves Multibox. On disable, IPC stops, pending outbound acknowledgments and remote snapshots are cleared, and deferred target forwarding is removed. Already accepted local game commands are not revoked. On enable, discovery restarts with a new outer session and DUAL presentation. Other clients may retain the disabled peer in their readiness list until the existing 15-second liveness timeout; remote snapshots expire after three seconds. The disabled client neither accepts nor sends IPC actions.
+The Multibox preference is persisted per character; SYNC versus LOCAL is not. Existing appearance keys, including `headers`, retain their saved values; missing new keys inherit defaults. Reset preserves Multibox. On disable, IPC stops, pending outbound acknowledgments and remote snapshots are cleared, and deferred target forwarding is removed. Already accepted local game commands are not revoked. On enable, discovery restarts with a new outer session and SYNC presentation. Other clients may retain the disabled peer in their readiness list until the existing 15-second liveness timeout; remote snapshots expire after three seconds. The disabled client neither accepts nor sends IPC actions.
 
 ## Native inter-client communication
 
@@ -669,11 +669,11 @@ Logical character and process addressing is not cryptographic authentication. SM
 
 Messages are not fragmented. Oversized messages are rejected.
 
-## Coordinated actions — DUAL
+## Coordinated actions — SYNC
 
 Coordinated gameplay is implemented through the shared action controller and native IPC transport.
 
-DUAL is the startup mode when Multibox is enabled; otherwise SOLO is used.
+SYNC is the startup mode when Multibox is enabled; otherwise SOLO is used.
 
 The local controller uses `shared_summon`, `shared_pet` and `shared_ja` to submit eligible local actions and forward corresponding requests to ready peers.
 
@@ -728,17 +728,17 @@ The forwarding context is consumed once, preventing repeated dispatch.
 
 Receiving clients resolve the explicit target through `vana.game.entity_by_id`. Target names must satisfy the existing ordinary alphabetic-name restriction.
 
-Invalid targets are declined rather than opening a remote selection cursor in DUAL.
+Invalid targets are declined rather than opening a remote selection cursor in SYNC.
 
 ### Independent outcomes
 
-DUAL does not require same-zone or same-party membership at the transport level.
+SYNC does not require same-zone or same-party membership at the transport level.
 
 Normal game restrictions still apply.
 
 A coordinated action may succeed on some characters while being declined by others.
 
-Receiving actions never re-enter outbound DUAL dispatch, preventing rebroadcast loops.
+Receiving actions never re-enter outbound SYNC dispatch, preventing rebroadcast loops.
 
 ## Independent remote control — LOCAL
 
@@ -750,7 +750,7 @@ The remote hotbar is a representation of another character's state, not a copy o
 
 LOCAL requests remote state approximately once per second.
 
-Ready peers may respond even when their own local operating mode is DUAL.
+Ready peers may respond even when their own local operating mode is SYNC.
 
 Remote control requires exactly one responding peer in the same zone.
 
