@@ -4,7 +4,7 @@ For current test procedures and rollback guidance, see [TEST.md](../TEST.md). Th
 
 ## 4.4.2.3 settings sidebar
 
-Run `texlua tests/native_ipc_mock.lua` and `texlua tests/target_sync_mock.lua`. The standalone suite passed 141 checks; passing the extracted v4.4.2.2 addon directory as the first argument adds seven mixed-build checks. The Target Sync suite passed 34 checks. Added menu navigation, presets, slider mutation/fallback, restore defaults, close and GUI stack checks. Native visual verification remains pending.
+Run `texlua tests/native_ipc_mock.lua` and `texlua tests/target_sync_mock.lua`. The standalone suite passed 141 checks; passing the extracted v4.4.2.2 addon directory as the first argument adds seven mixed-build checks. The Target Sync suite passed 34 checks. Added menu navigation, presets, slider mutation/fallback, restore defaults, close and GUI stack checks. The maintainer reports that v4.4.2.3 passed in-game acceptance.
 
 ## 4.4.2.2 Target Sync
 

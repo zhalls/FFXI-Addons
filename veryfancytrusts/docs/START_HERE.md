@@ -23,4 +23,4 @@
 
 ## Current validation status
 
-The recorded v0.4.8.0 offline QA covers ten suites and 1,395 assertions. Native rendering and settings migration on the live Windows game environment still require in-game acceptance; see the current README and [`GUI_0480.md`](GUI_0480.md).
+The recorded v0.4.8.0 offline QA covers ten suites and 1,395 assertions. The maintainer reports that current-version in-game acceptance, including native rendering and settings migration, passed; see the current README and [`GUI_0480.md`](GUI_0480.md).

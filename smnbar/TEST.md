@@ -3,7 +3,7 @@
 SMNBar's reliability comes from testing its individual systems as well as how they behave together in the game. The development process combines automated regression tests, native API diagnostics and live gameplay checks. Each tells us something different about the addon; none replaces the others.
 
 **Reference build:** v4.4.2.3  
-**Live status:** v4.4.2.2 maintainer-reported successful operation; new sidebar awaiting native rendering verification; detailed historical baseline v4.4.0.0 on VanaCore 0.9.101, CatsEyeXI, two local clients with MultiSend unloaded.
+**Live status:** The maintainer reports that v4.4.2.3 passed in-game acceptance. Individual current-version scenarios were not itemized. Historical baseline: v4.4.0.0 on VanaCore 0.9.101, CatsEyeXI, two local clients with MultiSend unloaded.
 
 ## Running the automated tests
 
@@ -149,7 +149,7 @@ The v4.4.0.0 development record includes five completed two-client resource-prof
 
 | Build | Recorded validation status |
 |---|---|
-| v4.4.2.3 | 141 standalone, seven mixed-build and 34 dedicated Target Sync mock checks passed; native settings rendering pending. |
+| v4.4.2.3 | 141 standalone, seven mixed-build and 34 dedicated Target Sync mock checks passed; maintainer reports in-game acceptance passed. |
 | v4.4.2.2 | 131 standalone, seven mixed-build and 34 dedicated Target Sync mock checks passed; maintainer reported successful live operation. |
 | v4.4.2.1 | Documentation and metadata revision; 125 standalone and seven mixed-build checks against v4.4.1.1 rerun. No fresh live test claimed. |
 | v4.4.2.0 | 125 standalone mock checks and seven mixed-build checks against v4.4.1.1 passed; maintainer reported successful live operation and appearance, without itemized results. |
@@ -179,4 +179,4 @@ If a regression is found, unload the candidate on participating clients, restore
 - [CHANGELOG.md](CHANGELOG.md) — historical release changes and testing milestones.
 - [DEPENDENCIES.md](DEPENDENCIES.md) — runtime requirements and compatibility.
 
-The checklists in this document are reusable test plans, not a declaration that every listed scenario has passed on the current release. Update the validation record when new tests are actually completed.
+The checklists in this document are reusable test plans, not itemized records of the current-version acceptance. The maintainer reports that v4.4.2.3 passed in-game acceptance. Update the validation record when future tests are completed.

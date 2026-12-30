@@ -277,7 +277,7 @@ SMNBar was built for the CatsEyeXI community and developed around VanaCore's cap
 | Standalone Ashita | Not currently supported |
 | Windower | Not supported |
 
-v4.4.2.3 updates only the settings menu. The maintainer reported successful live operation of v4.4.2.2 Target Sync; individual scenarios were not itemized. The new menu passed mocked regression checks and awaits live rendering verification. v4.4.2.2 is the immediate rollback baseline. See [TEST.md](TEST.md) for the scope and limits of validation.
+v4.4.2.3 updates only the settings menu. The maintainer reports that the current v4.4.2.3 build passed in-game acceptance, including the settings menu. v4.4.2.2 is the immediate rollback baseline. See [TEST.md](TEST.md) for validation scope and rollback guidance.
 
 For more information about runtime requirements and third-party dependencies, see [DEPENDENCIES.md](DEPENDENCIES.md).
 

@@ -26,7 +26,7 @@ To roll back a VeryFancyTrusts update, unload the addon and restore the saved pr
 
 0.4.5 adds responsive column budgets, a compact Trusts toolbar, adaptive preset panes, semantic Skillchains colors and structured Party Analysis with help. See docs/GUI_LAYOUT_045.md.
 
-0.4.4 adds a scoped midnight/amethyst GUI theme, Inter typography, density preference, party gauges, expanded weapon skill details and bundled evidence. 16 imported observations across seven Trusts yield 163 unified rows; Sanguine Blade is the only new assignment. Personal observations remain independent. See docs/GUI_DESIGN_SYSTEM.md and GUI_SOURCE_REVIEW.md for delivered and deferred features. 0.4.4 was visually reviewed in-game by the user; 0.4.5 was visually reviewed in-game by the user; 0.4.6 changes require a new in-game check. No change to summon/release logic, server AI or generated metadata.
+0.4.4 adds a scoped midnight/amethyst GUI theme, Inter typography, density preference, party gauges, expanded weapon skill details and bundled evidence. 16 imported observations across seven Trusts yield 163 unified rows; Sanguine Blade is the only new assignment. Personal observations remain independent. See docs/GUI_DESIGN_SYSTEM.md and GUI_SOURCE_REVIEW.md for delivered and deferred features. 0.4.4 and 0.4.5 were visually reviewed in-game; the maintainer reports the current v0.4.8.0 build passed in-game acceptance. No change to summon/release logic, server AI or generated metadata.
 
 ## Maintainer documentation
 
@@ -38,4 +38,4 @@ Original FancyTrusts concept and original Ashita addon: Arielfy. This native suc
 
 ## Acceptance
 
-One consolidated out-of-combat review: load, confirm new title and /vft, preserved settings/presets and saved WS evidence, basic Trusts/Presets/Skillchains rendering. Report issues together; no repeated toggles or dedicated WS farming. Normal gameplay can validate passive discovery and persistence later. Native migration and rendering have not yet been tested in-game.
+The maintainer reports that v0.4.8.0 passed in-game acceptance, including native settings migration and rendering. This current-version result supersedes older notes that those checks were pending.
