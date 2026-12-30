@@ -9,33 +9,20 @@ A collection of addons for Final Fantasy XI, developed, modernized, and maintain
 
 This repository focuses on improving the FFXI gameplay experience through intuitive interfaces, efficient implementations, reliable functionality, and native API integration.
 
-## Addon Collection
+## Addons
 
-### SMNBar - **A modernized, state-aware Summoner hotbar.**
-### VeryFancyTrusts - **Native VanaCore Trust management.**
-
-[SMNBar documentation](smnbar/README.md) | [VeryFancyTrusts documentation](veryfancytrusts/README.md) | [Downloads](https://github.com/zhalls/FFXI-Addons/releases) | [Report an issue](https://github.com/zhalls/FFXI-Addons/issues)
+| Addon | Overview |
+|---|---|
+| [SMNBar](smnbar/README.md) | A modernized, state-aware Summoner hotbar. |
+| [VeryFancyTrusts](veryfancytrusts/README.md) | Native VanaCore Trust Management. |
 
 ## Compatibility
 
 CatsEyeXI is the confirmed target environment for these addons. Compatibility with other FFXI servers or server/client combinations has not been verified. Refer to each addon's documentation for specific runtime requirements, dependencies, compatibility limitations, and installation instructions.
 
-## Downloads and Installation
+## Downloads
 
-Published versioned addon packages appear on the [Releases](https://github.com/zhalls/FFXI-Addons/releases) page. If no packages are listed, none have been published; draft packages become public only after review and manual publication.
-
-Each addon includes its own documentation covering installation, configuration, commands, and supported functionality.
-
-The main branch contains the repository's source code and documentation.
-
-### Maintainer: draft releases
-
-To prepare a release, update the addon's version and changelog, commit the intended source, then create and push a tag using four numeric version components. The tag version must exactly match `addon.version` in the addon's Lua entrypoint; the workflow rejects mismatches.
-
-- `smnbar-vX.Y.Z.W` creates `SMNBar_vX.Y.Z.W.zip` and a draft named `SMNBar vX.Y.Z.W`.
-- `veryfancytrusts-vX.Y.Z.W` creates `VeryFancyTrusts_vX.Y.Z.W.zip` and a draft named `VeryFancyTrusts vX.Y.Z.W`.
-
-The `Addon draft releases` workflow packages the complete tagged addon directory, retaining that directory as the ZIP's top-level folder, and opens a **draft** release with installation and documentation links. Review the draft and download/test its ZIP before publishing it manually. The workflow does not publish releases; malformed versions or duplicate release tags fail rather than being published or overwritten.
+Download published packages from [Releases](https://github.com/zhalls/FFXI-Addons/releases). See each addon's guide for installation instructions. Draft releases become public only after manual review and publication.
 
 ## Support and Feedback
 
@@ -52,6 +39,8 @@ Third-party assets and dependencies remain subject to their respective licensing
 ## Maintainer
 
 **Lunez** — [zhalls](https://github.com/zhalls)
+
+Maintainer release instructions: [RELEASING.md](RELEASING.md).
 
 ---
 
