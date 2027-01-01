@@ -1,0 +1,17 @@
+PASS disabled by default
+PASS disabled path does not read clock
+PASS start enables sampling
+PASS repeated start preserves session
+PASS correct aggregate timings
+PASS separate actions callback
+PASS unexecuted regions omitted
+PASS stop disables sampling
+PASS stopped report and callback do not read clock
+PASS new start clears previous statistics
+PASS reset stops sampling
+PASS reset clears duration and count
+PASS backwards clock disables profiling
+PASS clock error fails closed
+PASS missing clock fails closed
+PASS invalid command prints usage
+TOTAL 16 performance checks passed

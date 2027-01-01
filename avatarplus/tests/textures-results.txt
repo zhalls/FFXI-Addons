@@ -1,0 +1,12 @@
+PASS device acquired once via VanaCore
+PASS unique paths loaded once including failed path
+PASS duplicate icons share pointer
+PASS failed texture has no pointer
+PASS successful textures have numeric pointers
+PASS duplicate Load does not recreate textures
+PASS each successful texture released once
+PASS borrowed pointers cleared
+PASS duplicate Unload does not release twice
+PASS reload reacquires device and reloads textures
+PASS reload cleanup releases new resources
+TOTAL 11 texture lifecycle checks passed

@@ -1,0 +1,45 @@
+PASS fresh install uses defaults despite legacy files
+PASS reads only Avatar+ primary and backup
+PASS no preference file created before a change
+PASS first preference change saves successfully
+PASS saved in Avatar+ directory
+PASS legacy data untouched
+PASS existing Avatar+ settings persist on reload
+PASS subsequent preference change saves
+PASS own previous settings backed up
+PASS own backup recovery when primary missing
+PASS validation and unknown-key filtering retained
+PASS zoning does not change active character
+PASS second character initializes independently
+PASS second character saves to its own file
+PASS returning character loads own settings
+PASS native addon.path fallback resolves Avatar+ directory
+PASS all first-install reads and writes confined to Avatar+ directory
+PASS Hybrid preference resolves to System
+PASS new font and styles save
+PASS new typography values reload
+PASS unsupported italics cleared and rejected
+PASS default typography reset
+PASS VanaCore theme saves
+PASS VanaCore reload independent of typography
+PASS VanaCore Crystal saves
+PASS VanaCore Crystal reload independent of typography
+PASS Obsidian saves
+PASS Obsidian reload independent of typography
+PASS Classic XI saves
+PASS Classic XI reload independent of typography
+PASS Crimson saves
+PASS Crimson reload independent of typography
+PASS Glacier saves
+PASS Glacier reload independent of typography
+PASS excluded Verdant rejected
+PASS default theme unchanged
+PASS new effects default to curated theme
+PASS rounding clamped
+PASS three effects set independently
+PASS invalid overrides rejected
+PASS effects saved
+PASS effects survive reload
+PASS theme change preserves explicit overrides
+PASS restore defaults resets overrides
+TOTAL 44 checks passed

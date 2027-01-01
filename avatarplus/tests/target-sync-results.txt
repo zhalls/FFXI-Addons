@@ -1,0 +1,35 @@
+PASS disabled performs no API reads
+PASS no selected leader performs no API reads
+PASS initial target acquisition
+PASS frame throttle skips polling
+PASS matched identity avoids redundant writes
+PASS new hostile target
+PASS cleared leader target preserves follower target
+PASS leader targets follower
+PASS leader targets self
+PASS leader index change resolved by server ID
+PASS menu blocks retargeting
+PASS subtarget blocks retargeting
+PASS SMNBar action lock blocks retargeting
+PASS engaged follower blocked
+PASS dead follower blocked
+PASS dead leader blocked
+PASS invalid target blocked
+PASS failed acquisition attempted
+PASS same failed target suppressed
+PASS failed target eligible after retry interval
+PASS new target bypasses old retry timer
+PASS same index with different server ID reacquired
+PASS party departure invalidates leader
+PASS different zone leader rejected
+PASS party rejoin restores sync
+PASS zoning prevents acquisition
+PASS loading prevents acquisition
+PASS stale zone state prevents acquisition
+PASS zone recovery resumes synchronization
+PASS alliance member excluded
+PASS dropdown excludes self and alliance
+PASS disable stops API reads immediately
+PASS reenable resumes
+PASS reset clears cached state
+TOTAL 34 Target Sync checks passed

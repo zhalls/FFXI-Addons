@@ -1,0 +1,26 @@
+-- Run from addon root: texlua tests/performance_mock.lua
+local output, reads, t, checks = {}, 0, 10, 0
+local env=setmetatable({vana={time={clock=function() reads=reads+1; return t end}},print=function(s) output[#output+1]=s end},{__index=_G})
+local P=assert(loadfile('performance.lua','t',env))()
+local function check(ok,label) assert(ok,label); checks=checks+1; print('PASS '..label) end
+local function has(s) for _,line in ipairs(output) do if line:find(s,1,true) then return true end end end
+check(not P.active,'disabled by default')
+P:Finish('present',P:Begin()); check(reads==0,'disabled path does not read clock')
+P:Command('start'); check(P.active,'start enables sampling')
+local a=P:Begin(); t=t+.002; P:Finish('present',a)
+a=P:Begin(); t=t+.004; P:Finish('present',a)
+a=P:Begin(); t=t+.001; P:Finish('actions_update',a)
+P:Command('start'); check(has('already running'),'repeated start preserves session')
+P:Command('report'); check(has('present: 2 | 3.0000 | 4.0000 | 6.000'),'correct aggregate timings')
+check(has('actions_update: 1 | 1.0000 | 1.0000 | 1.000'),'separate actions callback')
+check(not has('remote_bar:'),'unexecuted regions omitted')
+P:Command('stop'); check(not P.active,'stop disables sampling')
+local n=reads; P:Finish('present',P:Begin()); P:Command('report'); check(reads==n,'stopped report and callback do not read clock')
+P:Command('start'); output={}; P:Command('report'); check(has('0 completed present callbacks') and not has('present:'),'new start clears previous statistics')
+P:Command('reset'); check(not P.active,'reset stops sampling')
+output={}; P:Command('report'); check(has('0.00s | 0 completed'),'reset clears duration and count')
+P:Command('start'); a=P:Begin(); t=t-1; P:Finish('present',a); check(not P.active and has('clock moved backwards'),'backwards clock disables profiling')
+env.vana.time.clock=function() error('mock failure') end; P:Command('start'); check(not P.active and has('clock unavailable or invalid'),'clock error fails closed')
+env.vana.time.clock=nil; P:Command('start'); check(not P.active and has('no native clock'),'missing clock fails closed')
+P:Command('unknown'); check(has('/avatar perf start | stop | report | reset'),'invalid command prints usage')
+print('TOTAL '..checks..' performance checks passed')

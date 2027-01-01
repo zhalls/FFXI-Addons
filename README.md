@@ -13,7 +13,7 @@ This repository focuses on improving the FFXI gameplay experience through intuit
 
 | Addon | Overview |
 |---|---|
-| [SMNBar](smnbar/README.md) | A modernized, state-aware Summoner hotbar. |
+| [Avatar+](avatarplus/) | **A modernized, state-aware Summoner hotbar.** |
 | [VeryFancyTrusts](veryfancytrusts/README.md) | Native VanaCore Trust Management. |
 
 ## Compatibility

@@ -1,0 +1,36 @@
+vanacore: 0.9.100 archived abilities.lua (case-insensitive exact lookup emulation)
+definitions: 107
+unique_candidates: 130
+found: 109
+missing: 21
+missing_ranks:
+  1 = aero
+  2 = aero iii
+  3 = bitter elegy
+  4 = blizzard
+  5 = blizzard iii
+  6 = chinook
+  7 = fire
+  8 = fire iii
+  9 = katabatic blades
+  10 = lunatic voice
+  11 = raise
+  12 = regal gash
+  13 = reraise
+  14 = stone
+  15 = stone iii
+  16 = thunder
+  17 = thunder iii
+  18 = tornado
+  19 = water
+  20 = water iii
+  21 = wind's blessing
+unresolved_definitions:
+  1 = bitter elegy
+  2 = chinook
+  3 = katabatic blades
+  4 = lunatic voice
+  5 = regal gash
+  6 = wind's blessing
+incomplete_metadata:
+name_mismatches:
