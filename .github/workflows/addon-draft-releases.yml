@@ -3,7 +3,6 @@ name: Addon draft releases
 on:
   push:
     tags:
-      - 'smnbar-v*'
       - 'veryfancytrusts-v*'
 
 permissions:
@@ -28,12 +27,6 @@ jobs:
           set -euo pipefail
 
           case "$RELEASE_TAG" in
-            smnbar-v*)
-              addon="smnbar"
-              version="${RELEASE_TAG#smnbar-v}"
-              title="SMNBar v${version}"
-              archive="SMNBar_v${version}.zip"
-              ;;
             veryfancytrusts-v*)
               addon="veryfancytrusts"
               version="${RELEASE_TAG#veryfancytrusts-v}"
