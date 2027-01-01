@@ -1,0 +1,304 @@
+PASS bidirectional handshake
+PASS SYNC local summon dispatch
+PASS SYNC remote summon uses local controller
+PASS dispatch acknowledgment
+PASS duplicate action suppressed
+PASS stale action suppressed
+PASS wrong recipient session suppressed
+PASS SYNC swap begins locally
+PASS unlearned remote summon does not release current pet
+PASS recipient validation decline acknowledged
+PASS confirmed local release then summon; remote unchanged
+PASS SYNC paired BP local dispatch
+PASS SYNC complementary BP preserved
+PASS no receiver rebroadcast
+PASS Healing Ruby II dispatch
+PASS Healing Ruby II self target preserved
+PASS Healing Ruby I interactive local dispatch
+PASS interactive SYNC waits for outgoing confirmation
+PASS Healing Ruby I forwards resolved explicit target
+PASS interactive dispatch consumed once
+PASS LOCAL / REMOTE mode toggle
+PASS LOCAL / REMOTE native snapshot selected
+PASS LOCAL / REMOTE remote click submitted
+PASS LOCAL / REMOTE action executes only on peer
+PASS LOCAL / REMOTE dispatch acknowledged
+PASS LOCAL / REMOTE local summon dispatch
+PASS LOCAL / REMOTE local action does not forward
+PASS LOCAL / REMOTE multiple-peer guard
+PASS SYNC multiple-ready-peer dispatch
+PASS SYNC addressed per ready peer
+PASS action accepted with lost ACK
+PASS transport accepted but ACK pending
+PASS automatic timeout and cleanup
+PASS late ACK ignored; no automatic retry
+PASS pre-restart action accepted
+PASS offline peer removed
+PASS offline action withheld
+PASS new process rediscovered and handshake restored
+PASS old addressed action rejected by new session
+PASS new session action accepted
+PASS new session action acknowledged
+PASS listener liveness expires with process online
+PASS same-PID listener restart recovers readiness
+PASS retired session hello rejected
+PASS oversized action rejected before send
+PASS oversized outbound cleanup
+PASS oversized inbound rejected before decode
+PASS malformed JSON contained
+PASS false native send handled
+PASS valid message after rejection
+PASS valid recovery acknowledged
+[Avatar+] Native IPC unavailable; local actions remain usable.
+PASS IPC registration failure exposed
+PASS local action works without IPC
+PASS local SYNC dispatch while peer chat active
+PASS remote chat guard preserved
+PASS LOCAL / REMOTE nonzero recast preserved in compact snapshot
+PASS LOCAL / REMOTE zero recasts omitted without oversizing state
+PASS LOCAL / REMOTE same-zone selection invalidated on peer zone change
+PASS new zone session handshakes
+PASS LOCAL / REMOTE does not select different-zone peer
+PASS LOCAL / REMOTE action with snapshot pet identity submitted
+PASS LOCAL / REMOTE changed pet prevents stale action
+PASS incompatible protocol version rejected
+PASS unresponsive peer state reported
+PASS SYNC local action preserved when peer unresponsive
+PASS no-ready-peer diagnostic counter
+PASS pending acknowledgment capacity bounded
+PASS pending overflow withheld
+PASS bounded pending requests expire without retries
+PASS entrypoint version updated
+PASS REN02 native identity and maintainer metadata
+PASS REN02 approved description
+PASS REN02 action event namespace
+PASS REN03 sole command event key
+PASS unrelated or retired command ignored: /smnbar
+PASS unrelated or retired command ignored: /SMNBAR settings
+PASS unrelated or retired command ignored: /avatarplus
+PASS unrelated or retired command ignored: /avatar+
+PASS unrelated or retired command ignored: /avp
+PASS unrelated or retired command ignored: /avatarx
+PASS unrelated or retired command ignored: /avatarx settings
+PASS unrelated or retired command ignored: /ma "Fenrir" <me>
+PASS bare command opens settings
+PASS bare command is idempotent
+PASS settings command toggles closed
+PASS minimum scale command
+PASS maximum scale command and case/whitespace handling
+PASS invalid scale rejected: 49
+PASS invalid scale rejected: 151
+PASS invalid scale rejected: 80.5
+PASS unlock command
+PASS lock command
+PASS restore initial scale for scenario
+PASS help uses new command
+PASS bare perf usage uses new command
+PASS profiler starts disabled
+PASS blocked profiler command ignored
+PASS profiler command starts locally
+PASS profiler command stops
+PASS profiler reset stays disabled
+PASS startup SYNC and legacy appearance preference loading
+PASS legacy preferences default Target Sync off
+PASS settings Target Sync toggle on
+PASS Party Leader dropdown selection
+PASS toggle off retains leader
+PASS new preferences default enabled
+PASS SYNC label and header
+PASS mode control minimum width
+PASS LOCAL command is local only
+PASS LOCAL and REMOTE labels and tooltip
+PASS independent headers display local and remote HP
+PASS compact settings header uses current version and close button
+PASS settings switch draws native knob
+PASS all settings title states receive scoped theme colors
+PASS settings avatar filter independent of HP
+PASS header master preserves child preferences
+PASS disabled child setting cannot change while headers hidden
+PASS settings HP filter independent of avatar name
+PASS Layout sidebar exposes all presets
+PASS sidebar preset retains existing values
+PASS native slider applies preference
+PASS legacy theme defaults to Arcane Glass
+PASS theme selector changes preference
+PASS third theme selectable
+PASS gold hotbar receives warm theme background
+PASS glass hotbar receives navy and translucent background
+PASS tactical theme opacity applied
+PASS theme selection preserves icon scale
+PASS invalid theme rejected
+PASS VanaCore selectable
+PASS VanaCore decorative navigation and slider draw
+PASS VanaCore section heading
+PASS VanaCore preserves layout scale
+PASS VanaCore native toggle knob
+PASS VanaCore Crystal selectable
+PASS VanaCore Crystal preserves icon scale
+PASS Obsidian selectable
+PASS Obsidian preserves icon scale
+PASS Classic XI selectable
+PASS Classic XI preserves icon scale
+PASS Crimson selectable
+PASS Crimson preserves icon scale
+PASS Glacier selectable
+PASS Glacier preserves icon scale
+PASS font profile selection
+PASS Appearance reports unavailable active font faces rather than silent fallback
+PASS Bold checkbox changes preference
+PASS Rajdhani disables unsupported Italic
+PASS Inter supports independent Bold and Italic
+PASS unsupported style cleared on profile change
+PASS Bold checkbox can be turned off
+PASS font scaling independent of icon scaling
+PASS drag stages quantized draft without changing applied preferences
+PASS draft persists and settings geometry remains stable across drag frames
+PASS refined panel height remains stable during drag
+PASS unchanged held frame retains draft without committing
+PASS release commits exactly once
+PASS idle frame does not repeat commit
+PASS font increment applies five percent
+PASS font decrement applies five percent
+PASS lost interaction without completed edit discards draft
+PASS leaving Appearance discards pending drag
+PASS closing settings discards pending drag
+PASS invalid profile rejected
+PASS font scale quantized
+PASS typography reset independent
+PASS typography reset preserves theme
+PASS opacity slider respects range
+PASS font slider failure retains increment controls
+PASS font slider failure retains decrement controls
+PASS slider failure uses existing increment fallback
+PASS fallback decrement works
+PASS About page displays version without other controls
+PASS REN06 About developer attribution
+PASS sidebar footer restores existing defaults
+PASS restore defaults resets theme
+PASS sidebar Close closes settings
+PASS native window close updates settings state
+PASS menu style and window stacks balanced
+PASS LOCAL command idempotent
+PASS SYNC command case-insensitive
+PASS SYNC command idempotent
+PASS removed or indicator command rejected: dual
+PASS removed or indicator command rejected: duo
+PASS removed or indicator command rejected: msa
+PASS removed or indicator command rejected: remote
+PASS blocked command does not change mode
+PASS help includes canonical commands only
+PASS GUI SYNC button toggles to LOCAL
+PASS GUI LOCAL button toggles to SYNC
+PASS slash mode change cancels armed shortcut
+PASS new shortcut press works after mode change
+PASS native input and render registered on load
+PASS legacy non-consuming hotkey policy preserved
+PASS orphan repeat does not arm shortcut
+PASS held key executes exactly once on release
+PASS blocked press or release cannot execute
+PASS chat input does not execute hotkey
+PASS ImGui keyboard capture prevents shortcut
+PASS focus loss cancels armed shortcut
+PASS extended scan code does not alias hotbar
+PASS left and right Shift select JA shortcuts
+PASS modifier release cancels armed shortcut
+PASS busy state established by actual action controller
+PASS busy slash mode switch refused
+PASS busy GUI mode switch refused
+PASS SOLO disables IPC without interrupting local action
+PASS SOLO indicator and no-pet header
+PASS busy SOLO to LOCAL refused without enabling IPC
+PASS busy SOLO to SYNC refused without enabling IPC
+PASS SOLO IPC status
+PASS SOLO rejects direct inbound action
+PASS appearance reset preserves Multibox
+PASS local action finished before mode transitions
+PASS SOLO to SYNC enables Multibox
+PASS SYNC to LOCAL
+PASS LOCAL to SYNC
+PASS SYNC to SOLO
+PASS blocked LOCAL cannot enable Multibox
+PASS SOLO to LOCAL enables Multibox
+PASS LOCAL repeated is idempotent
+PASS LOCAL to SOLO
+PASS reenabling restores SYNC
+PASS SYNC repeated is idempotent
+PASS reenabling restores bidirectional peer discovery
+PASS settings Multibox toggle stops IPC
+PASS settings Multibox toggle restarts IPC
+PASS explicit multibox off
+PASS invalid leader preference rejected
+PASS command listener removed; preferences saved
+PASS native input and render removed on unload
+PASS reload preserves SOLO preference
+PASS Target Sync preferences survive reload
+PASS typography preferences survive reload
+PASS theme with spaces survives reload
+PASS JOB01 cold non-SMN load avoids controller and texture setup
+PASS JOB01 dormant packet listeners absent
+PASS JOB01 dormant frames skip state reads, Target Sync and hotbars
+PASS JOB01 dormant keyboard ignored
+PASS JOB01 dormant mode command cannot activate IPC
+PASS JOB01 settings remain available while dormant
+PASS JOB01 activation on SMN preserves SOLO
+PASS JOB01 activation preserves typography and theme
+PASS JOB01 active LOCAL mode established
+PASS JOB01 active peers discovered
+PASS JOB01 job event immediately stops action and IPC controllers
+PASS JOB01 event removes IPC and packet hooks
+PASS JOB01 dormant updates issue no state reads, Target Sync or commands
+PASS JOB01 dormant inbound action refused
+PASS JOB01 armed key cleared across job transition
+PASS JOB01 resumes LOCAL and reuses cached textures
+PASS JOB01 reactivation restores peer discovery
+PASS JOB01 release-to-summon sequence pending before suspension
+PASS JOB01 pending summon follow-up discarded across job transition
+PASS JOB01 unknown job fails closed without event
+PASS JOB01 resumes when job known again
+PASS JOB01 frame fallback detects non-SMN job
+PASS JOB01 dormant Multibox preference changes honored on activation
+PASS JOB01 lifecycle listeners removed on unload
+PASS spirit normalization and valid zero HP
+PASS invalid HP omitted
+PASS nonnumeric HP omitted
+PASS HP independent of pet-name filter
+PASS no pet suppresses HP
+PASS unavailable state does not claim no pet
+PASS remote snapshot carries HP
+PASS remote HP refresh preserves zero
+PASS missing remote HP supported
+PASS remote release clears HP
+PASS remote new pet HP
+PASS expired snapshot hidden
+PASS SOLO local summon works
+PASS SOLO local action sends no IPC
+PASS new IPC registration key only
+PASS outbound discovery uses Avatar+ tag and version 1
+PASS new namespace coordinated action
+PASS new namespace action and ACK
+PASS legacy addressed action ignored without ACK
+PASS legacy discovery cannot replace current peer
+PASS legacy malformed traffic skipped before decoding
+PASS decoded legacy tag rejected even with new tag in payload
+PASS new IPC listener removed on stop
+PASS both builds actually transmit distinct discovery tags
+PASS mixed builds never become ready peers
+PASS mixed peer counts remain zero
+PASS both directions refuse remote requests
+PASS Avatar+ local action still usable
+PASS Avatar+ summon never reaches legacy client
+PASS legacy local action still usable
+PASS legacy summon never reaches Avatar+ client
+PASS native pet metadata and action resolved together
+PASS remote and local use the same cached native metadata
+PASS native display name does not change command spelling
+PASS missing native description does not suppress valid JA
+PASS missing native ability does not create a button
+PASS missing native ranked abilities do not create a remote action
+PASS rank selection falls back to existing native record
+[Avatar+] Command failed: tests/native_ipc_mock.lua:690: simulated native dispatch error
+PASS native dispatch error declines action
+PASS failed native dispatch does not broadcast
+PASS native dispatch failure clears pending state
+PASS native dispatch recovery preserves command and routing
+TOTAL 301 checks passed

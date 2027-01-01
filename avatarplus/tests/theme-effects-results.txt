@@ -1,0 +1,43 @@
+PASS Arcane Glass curated defaults
+PASS Arcane Glass cached palette preserves source tokens
+PASS Arcane Glass exact optional primitive counts
+PASS Arcane Glass disable and override invalidate cache
+PASS Modern Tactical curated defaults
+PASS Modern Tactical cached palette preserves source tokens
+PASS Modern Tactical exact optional primitive counts
+PASS Modern Tactical disable and override invalidate cache
+PASS Aetheric Gold curated defaults
+PASS Aetheric Gold cached palette preserves source tokens
+PASS Aetheric Gold exact optional primitive counts
+PASS Aetheric Gold disable and override invalidate cache
+PASS VanaCore curated defaults
+PASS VanaCore cached palette preserves source tokens
+PASS VanaCore exact optional primitive counts
+PASS VanaCore disable and override invalidate cache
+PASS VanaCore Crystal curated defaults
+PASS VanaCore Crystal cached palette preserves source tokens
+PASS VanaCore Crystal exact optional primitive counts
+PASS VanaCore Crystal disable and override invalidate cache
+PASS Obsidian curated defaults
+PASS Obsidian cached palette preserves source tokens
+PASS Obsidian exact optional primitive counts
+PASS Obsidian disable and override invalidate cache
+PASS Classic XI curated defaults
+PASS Classic XI cached palette preserves source tokens
+PASS Classic XI exact optional primitive counts
+PASS Classic XI disable and override invalidate cache
+PASS Crimson curated defaults
+PASS Crimson cached palette preserves source tokens
+PASS Crimson exact optional primitive counts
+PASS Crimson disable and override invalidate cache
+PASS Glacier curated defaults
+PASS Glacier cached palette preserves source tokens
+PASS Glacier exact optional primitive counts
+PASS Glacier disable and override invalidate cache
+PASS VanaCore explicit opt-in works
+PASS zero opacity skips backdrop effects
+PASS tiny window safely skipped
+PASS missing native primitives safe
+PASS unsupported native signatures contained
+PASS invalid theme resolves to default
+TOTAL 42 theme effects checks passed

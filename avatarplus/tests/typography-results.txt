@@ -1,0 +1,154 @@
+PASS new registrations deferred one frame
+PASS System registers only selected variant
+PASS System body
+PASS System mode uses chosen face
+PASS nested stack restored
+PASS scale uses existing face
+PASS measured fitting restores stack
+PASS Inter bold lazy registration
+PASS Rajdhani Regular with optical scaling
+PASS System profile reuse
+PASS active owned font is not removed
+PASS selective cleanup retains host
+PASS reload registers owned faces again
+PASS reload cleanup
+PASS missing files use host
+PASS locked atlas not modified
+PASS registration retries when unlocked
+PASS locked cleanup leaves atlas intact
+PASS unlocked cleanup
+PASS registration failure preserves host
+PASS push failure does not pop host
+PASS System role sizes unchanged
+PASS System role sizes unchanged
+PASS minimum scale normalized before rounding
+PASS maximum scale normalized before rounding
+PASS normalized font respects size cap
+PASS Inter unchanged
+PASS System unchanged
+PASS Rajdhani profile normalized including Regular fallback
+PASS Segoe fallback does not receive Rajdhani compensation
+PASS host fallback does not receive Rajdhani compensation
+PASS owned measurement cache hit
+PASS unchanged frame retains cache
+PASS effective size separates entries
+PASS scale invalidates measurements
+PASS profile change invalidates cache
+PASS bounded cache evicts old entries
+PASS host fallback remains uncached
+PASS failed push is not cached
+PASS native atlas registration fallback resolves face
+PASS lazy atlas faces are owned and selectively removed
+PASS native face registrations deferred to frame preparation
+PASS native path uses Windows separators and precedes compatibility root
+PASS preview verifies actual selected face
+PASS stale native path falls back to actual compatibility asset
+PASS transient registration failure exercised
+PASS failed registration not retried every frame
+PASS registration failure visible in preview
+PASS profile switch recovers transient registration failure
+PASS missing assets visible in preview
+PASS preview detects silent native font mismatch
+PASS existing atlas face selected directly without files or new registration
+PASS borrowed face verified by debug name
+PASS profile switch uses actual Rajdhani atlas object
+PASS Rajdhani SemiBold fallback when Medium and Regular absent
+PASS borrowed duplicates never removed
+PASS atlas reindex resolves remaining duplicate
+PASS registration return value ignored in favor of actual atlas entry
+PASS only verified appended registrations removed
+PASS same-count atlas replacement refreshes reference and cache
+PASS borrowed face does not require FontId to render
+PASS borrowed face without FontId never removed
+PASS eleven profiles; Hybrid removed
+PASS System bold=false italic=false selects genuine available face
+PASS style cleanup retains host
+PASS System bold=false italic=true selects genuine available face
+PASS style cleanup retains host
+PASS System bold=true italic=false selects genuine available face
+PASS style cleanup retains host
+PASS System bold=true italic=true selects genuine available face
+PASS style cleanup retains host
+PASS Inter bold=false italic=false selects genuine available face
+PASS style cleanup retains host
+PASS Inter bold=false italic=true selects genuine available face
+PASS style cleanup retains host
+PASS Inter bold=true italic=false selects genuine available face
+PASS style cleanup retains host
+PASS Inter bold=true italic=true selects genuine available face
+PASS style cleanup retains host
+PASS Rajdhani bold=false italic=false selects genuine available face
+PASS style cleanup retains host
+PASS Rajdhani bold=false italic=true selects genuine available face
+PASS style cleanup retains host
+PASS Rajdhani bold=true italic=false selects genuine available face
+PASS style cleanup retains host
+PASS Rajdhani bold=true italic=true selects genuine available face
+PASS style cleanup retains host
+PASS Liberation Serif bold=false italic=false selects genuine available face
+PASS style cleanup retains host
+PASS Liberation Serif bold=false italic=true selects genuine available face
+PASS style cleanup retains host
+PASS Liberation Serif bold=true italic=false selects genuine available face
+PASS style cleanup retains host
+PASS Liberation Serif bold=true italic=true selects genuine available face
+PASS style cleanup retains host
+PASS Liberation Sans bold=false italic=false selects genuine available face
+PASS style cleanup retains host
+PASS Liberation Sans bold=false italic=true selects genuine available face
+PASS style cleanup retains host
+PASS Liberation Sans bold=true italic=false selects genuine available face
+PASS style cleanup retains host
+PASS Liberation Sans bold=true italic=true selects genuine available face
+PASS style cleanup retains host
+PASS Libre Baskerville bold=false italic=false selects genuine available face
+PASS style cleanup retains host
+PASS Libre Baskerville bold=false italic=true selects genuine available face
+PASS style cleanup retains host
+PASS Libre Baskerville bold=true italic=false selects genuine available face
+PASS style cleanup retains host
+PASS Libre Baskerville bold=true italic=true selects genuine available face
+PASS style cleanup retains host
+PASS Roboto Condensed bold=false italic=false selects genuine available face
+PASS style cleanup retains host
+PASS Roboto Condensed bold=false italic=true selects genuine available face
+PASS style cleanup retains host
+PASS Roboto Condensed bold=true italic=false selects genuine available face
+PASS style cleanup retains host
+PASS Roboto Condensed bold=true italic=true selects genuine available face
+PASS style cleanup retains host
+PASS Open Sans bold=false italic=false selects genuine available face
+PASS style cleanup retains host
+PASS Open Sans bold=false italic=true selects genuine available face
+PASS style cleanup retains host
+PASS Open Sans bold=true italic=false selects genuine available face
+PASS style cleanup retains host
+PASS Open Sans bold=true italic=true selects genuine available face
+PASS style cleanup retains host
+PASS IBM Plex Sans bold=false italic=false selects genuine available face
+PASS style cleanup retains host
+PASS IBM Plex Sans bold=false italic=true selects genuine available face
+PASS style cleanup retains host
+PASS IBM Plex Sans bold=true italic=false selects genuine available face
+PASS style cleanup retains host
+PASS IBM Plex Sans bold=true italic=true selects genuine available face
+PASS style cleanup retains host
+PASS IBM Plex Mono bold=false italic=false selects genuine available face
+PASS style cleanup retains host
+PASS IBM Plex Mono bold=false italic=true selects genuine available face
+PASS style cleanup retains host
+PASS IBM Plex Mono bold=true italic=false selects genuine available face
+PASS style cleanup retains host
+PASS IBM Plex Mono bold=true italic=true selects genuine available face
+PASS style cleanup retains host
+PASS Cinzel bold=false italic=false selects genuine available face
+PASS style cleanup retains host
+PASS Cinzel bold=false italic=true selects genuine available face
+PASS style cleanup retains host
+PASS Cinzel bold=true italic=false selects genuine available face
+PASS style cleanup retains host
+PASS Cinzel bold=true italic=true selects genuine available face
+PASS style cleanup retains host
+PASS style change invalidates cache and loads only new style
+PASS legacy Hybrid resolves to System
+TOTAL 153 typography checks passed

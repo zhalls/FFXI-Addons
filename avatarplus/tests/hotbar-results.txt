@@ -1,0 +1,154 @@
+PASS header segments retain name, avatar and HP
+PASS mode accent and active summon outline rendered
+PASS main hotbar stacks balanced
+PASS Arcane Glass effects rendered independently of original outline
+PASS local recast uses direct overlay inside item bounds
+PASS direct overlay creates no child windows and balances stack
+PASS ready ability uses shortcut overlay
+PASS job ability timer uses direct overlay
+PASS remote header and timer rendered
+PASS remote stacks balanced
+PASS exact numeric window flags on all five hotbars
+PASS remote active icon tint and ready ability remain distinct
+PASS summon gets contrasting backing while ability remains transparent
+PASS Arcane Glass local avatar white
+PASS Arcane Glass remote avatar white and ability unchanged
+PASS Arcane Glass local spirit unchanged
+PASS Arcane Glass remote spirit and ability unchanged
+PASS Arcane Glass local deployed avatar whole tile dims
+PASS Arcane Glass remote deployed avatar whole tile dims; ability unchanged
+PASS Arcane Glass local deployed spirit whole tile dims
+PASS Arcane Glass remote deployed spirit whole tile dims
+PASS Arcane Glass nondeployed avatar stays bright
+PASS Arcane Glass nondeployed spirit unchanged
+PASS Arcane Glass toggle off restores full avatar tile
+PASS Arcane Glass toggle off restores full spirit tile
+PASS Modern Tactical local avatar white
+PASS Modern Tactical remote avatar white and ability unchanged
+PASS Modern Tactical local spirit unchanged
+PASS Modern Tactical remote spirit and ability unchanged
+PASS Modern Tactical local deployed avatar whole tile dims
+PASS Modern Tactical remote deployed avatar whole tile dims; ability unchanged
+PASS Modern Tactical local deployed spirit whole tile dims
+PASS Modern Tactical remote deployed spirit whole tile dims
+PASS Modern Tactical nondeployed avatar stays bright
+PASS Modern Tactical nondeployed spirit unchanged
+PASS Modern Tactical toggle off restores full avatar tile
+PASS Modern Tactical toggle off restores full spirit tile
+PASS Aetheric Gold local avatar white
+PASS Aetheric Gold remote avatar white and ability unchanged
+PASS Aetheric Gold local spirit unchanged
+PASS Aetheric Gold remote spirit and ability unchanged
+PASS Aetheric Gold local deployed avatar whole tile dims
+PASS Aetheric Gold remote deployed avatar whole tile dims; ability unchanged
+PASS Aetheric Gold local deployed spirit whole tile dims
+PASS Aetheric Gold remote deployed spirit whole tile dims
+PASS Aetheric Gold nondeployed avatar stays bright
+PASS Aetheric Gold nondeployed spirit unchanged
+PASS Aetheric Gold toggle off restores full avatar tile
+PASS Aetheric Gold toggle off restores full spirit tile
+PASS VanaCore local avatar white
+PASS VanaCore remote avatar white and ability unchanged
+PASS VanaCore local spirit unchanged
+PASS VanaCore remote spirit and ability unchanged
+PASS VanaCore local deployed avatar whole tile dims
+PASS VanaCore remote deployed avatar whole tile dims; ability unchanged
+PASS VanaCore local deployed spirit whole tile dims
+PASS VanaCore remote deployed spirit whole tile dims
+PASS VanaCore nondeployed avatar stays bright
+PASS VanaCore nondeployed spirit unchanged
+PASS VanaCore toggle off restores full avatar tile
+PASS VanaCore toggle off restores full spirit tile
+PASS VanaCore Crystal local avatar white
+PASS VanaCore Crystal remote avatar white and ability unchanged
+PASS VanaCore Crystal local spirit unchanged
+PASS VanaCore Crystal remote spirit and ability unchanged
+PASS VanaCore Crystal local deployed avatar whole tile dims
+PASS VanaCore Crystal remote deployed avatar whole tile dims; ability unchanged
+PASS VanaCore Crystal local deployed spirit whole tile dims
+PASS VanaCore Crystal remote deployed spirit whole tile dims
+PASS VanaCore Crystal nondeployed avatar stays bright
+PASS VanaCore Crystal nondeployed spirit unchanged
+PASS VanaCore Crystal toggle off restores full avatar tile
+PASS VanaCore Crystal toggle off restores full spirit tile
+PASS Obsidian local avatar white
+PASS Obsidian remote avatar white and ability unchanged
+PASS Obsidian local spirit unchanged
+PASS Obsidian remote spirit and ability unchanged
+PASS Obsidian local deployed avatar whole tile dims
+PASS Obsidian remote deployed avatar whole tile dims; ability unchanged
+PASS Obsidian local deployed spirit whole tile dims
+PASS Obsidian remote deployed spirit whole tile dims
+PASS Obsidian nondeployed avatar stays bright
+PASS Obsidian nondeployed spirit unchanged
+PASS Obsidian toggle off restores full avatar tile
+PASS Obsidian toggle off restores full spirit tile
+PASS Classic XI local avatar white
+PASS Classic XI remote avatar white and ability unchanged
+PASS Classic XI local spirit unchanged
+PASS Classic XI remote spirit and ability unchanged
+PASS Classic XI local deployed avatar whole tile dims
+PASS Classic XI remote deployed avatar whole tile dims; ability unchanged
+PASS Classic XI local deployed spirit whole tile dims
+PASS Classic XI remote deployed spirit whole tile dims
+PASS Classic XI nondeployed avatar stays bright
+PASS Classic XI nondeployed spirit unchanged
+PASS Classic XI toggle off restores full avatar tile
+PASS Classic XI toggle off restores full spirit tile
+PASS Crimson local avatar white
+PASS Crimson remote avatar white and ability unchanged
+PASS Crimson local spirit unchanged
+PASS Crimson remote spirit and ability unchanged
+PASS Crimson local deployed avatar whole tile dims
+PASS Crimson remote deployed avatar whole tile dims; ability unchanged
+PASS Crimson local deployed spirit whole tile dims
+PASS Crimson remote deployed spirit whole tile dims
+PASS Crimson nondeployed avatar stays bright
+PASS Crimson nondeployed spirit unchanged
+PASS Crimson toggle off restores full avatar tile
+PASS Crimson toggle off restores full spirit tile
+PASS Glacier local avatar white
+PASS Glacier remote avatar white and ability unchanged
+PASS Glacier local spirit unchanged
+PASS Glacier remote spirit and ability unchanged
+PASS Glacier local deployed avatar whole tile dims
+PASS Glacier remote deployed avatar whole tile dims; ability unchanged
+PASS Glacier local deployed spirit whole tile dims
+PASS Glacier remote deployed spirit whole tile dims
+PASS Glacier nondeployed avatar stays bright
+PASS Glacier nondeployed spirit unchanged
+PASS Glacier toggle off restores full avatar tile
+PASS Glacier toggle off restores full spirit tile
+PASS ID-based local icon click preserves local action
+PASS ID-based remote icon click preserves remote action
+PASS local pet tooltip reads native metadata
+PASS job ability tooltip reads native metadata
+PASS remote tooltip reads native metadata
+PASS missing draw-list falls back to legacy overlay
+PASS disabled shortcuts omit idle overlay
+PASS header master toggle respected
+PASS first frame retains native background while probing draw-list support
+PASS content-sized header narrower than icon row
+PASS custom header adds only the native no-background flag
+PASS eight avatar slots have distinct native image IDs even with shared texture
+PASS locked main bar retains native no-move flag
+PASS integrated tab joins body without overlap or gap
+PASS header separators and custom drawing scopes balanced
+PASS no-pet tab contracts to content
+PASS SYNC combined header remains integrated
+PASS remote tab has its own measured silhouette
+PASS REMOTE reserves a distinct accent gutter
+PASS remote integrated draw-list scopes balanced
+PASS waiting remote header is not duplicated in body
+PASS waiting background has one silhouette with rounded outer corners only
+PASS waiting header gains eight pixels of window padding per side
+PASS waiting silhouette spans header and body
+PASS waiting remote status retained when headers disabled
+PASS headerless waiting uses wider native background
+PASS connected remote restores original padding and two-part silhouette
+PASS waiting and reconnect paths balance drawing scopes
+PASS headers disabled restores native body-only background
+PASS draw failure still unwinds channel and clip state
+PASS failed custom rendering selects sticky native fallback
+PASS fallback does not alternate and flicker
+TOTAL 153 hotbar checks passed
