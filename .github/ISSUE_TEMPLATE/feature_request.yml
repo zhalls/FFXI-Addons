@@ -9,9 +9,7 @@ body:
     attributes:
       label: Addon
       options:
-        - SMNBar
         - VeryFancyTrusts
-        - Both
         - Not sure
     validations:
       required: true

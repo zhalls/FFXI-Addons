@@ -14,14 +14,13 @@ Use four numeric version components, and make the tag version match `addon.versi
 
 | Addon | Tag pattern | ZIP asset | Draft title |
 |---|---|---|---|
-| SMNBar | `smnbar-vX.Y.Z.W` | `SMNBar_vX.Y.Z.W.zip` | `SMNBar vX.Y.Z.W` |
 | VeryFancyTrusts | `veryfancytrusts-vX.Y.Z.W` | `VeryFancyTrusts_vX.Y.Z.W.zip` | `VeryFancyTrusts vX.Y.Z.W` |
 
 Replace `X.Y.Z.W` with the addon's version, then create and push the tag. For example:
 
 ```sh
-git tag smnbar-v4.4.2.3
-git push origin smnbar-v4.4.2.3
+git tag veryfancytrusts-v0.4.8.0
+git push origin veryfancytrusts-v0.4.8.0
 ```
 
 Pushing a matching tag starts the **Addon draft releases** workflow. It validates the version, packages the complete tagged addon directory with that folder as the ZIP's top-level directory, and creates a draft release with installation and documentation links.
